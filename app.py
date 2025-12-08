@@ -11,7 +11,7 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import letter
 
 # --- CONFIG ---
-GRID_SIZE = 15
+GRID_SIZE = 25
 CELL_PIX = 48
 VISHNU_IMAGE_PATH = "./icons/icon-192.png"
 DATA_JSON = "vishnu_sahasranama_1000.json"
@@ -232,3 +232,4 @@ with open(pdf_file, "rb") as f:
     st.download_button("Download Page PDF", f, file_name=pdf_file)
 
 # --- End of app.py ---
+
