@@ -346,7 +346,7 @@ function applyFound(){{
   // re-mark found
   for(const f of found){{
     for(const [r,c] of f.coords){{
-      const id = `cell-${r}-${c}`;
+      const id = "cell-" + r + "-" + c;
       const el = document.getElementById(id);
       if(el) el.classList.add('found');
     }}
@@ -484,6 +484,7 @@ if skipped:
 
 # ----------------- Notes -----------------
 st.info("Click cells directly in the crossword. Selected cells highlight blue; when a word is matched the whole word will lock green and the clue will be struck through in blue. Progress is saved in your browser's localStorage for this page.")
+
 
 
 
