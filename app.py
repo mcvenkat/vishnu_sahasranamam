@@ -400,7 +400,7 @@ function checkActiveWord(){{
   const wr = w.split('').reverse().join('');
   let matchedIdx = -1;
   for(let i=0;i<words.length;i++){{
-    if(words[i] === w || words[i] === wr){ matchedIdx = i; break; }
+    if(words[i] === w || words[i] === wr){{ matchedIdx = i; break; }}
   }}
   if(matchedIdx >= 0){{
     // record found coords (normalize order to match word direction)
@@ -484,3 +484,4 @@ if skipped:
 
 # ----------------- Notes -----------------
 st.info("Click cells directly in the crossword. Selected cells highlight blue; when a word is matched the whole word will lock green and the clue will be struck through in blue. Progress is saved in your browser's localStorage for this page.")
+
