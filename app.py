@@ -411,7 +411,7 @@ function checkActiveWord(){{
     // mark found cells
     for(const [r,c] of coords){{
       const el = document.getElementById(`cell-${r}-${c}`);
-      if(el){ el.classList.remove('active'); el.classList.add('found'); }
+      if(el){{ el.classList.remove('active'); el.classList.add('found'); }}
     }}
     // strike clue
     const clueEl = document.getElementById(`clue-${matchedIdx}`);
@@ -484,4 +484,5 @@ if skipped:
 
 # ----------------- Notes -----------------
 st.info("Click cells directly in the crossword. Selected cells highlight blue; when a word is matched the whole word will lock green and the clue will be struck through in blue. Progress is saved in your browser's localStorage for this page.")
+
 
