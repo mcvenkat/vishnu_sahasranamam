@@ -6,6 +6,7 @@ import string
 import textwrap
 import io
 import os
+import base64
 from PIL import Image, ImageDraw, ImageFont
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import letter
@@ -32,7 +33,7 @@ st.markdown(
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function() {
-    navigator.serviceWorker && navigator.serviceWorker.register('/sw.js').catch(e => console.warn('SW failed', e));
+    try { navigator.serviceWorker && navigator.serviceWorker.register('/sw.js'); } catch(e) {}
   });
 }
 </script>
@@ -144,20 +145,19 @@ def draw_overlay_image(grid, background_path, cell_px=CELL_PIX, line_color=(0,0,
     canvas = Image.new("RGBA", (out_px, out_px), (0,0,0,0))
     draw = ImageDraw.Draw(canvas)
 
-    # draw letters and grid lines
-    font_size = int(cell_px * 0.6)
-    try:
-        pil_font = ImageFont.truetype("DejaVuSans-Bold.ttf", font_size)
-    except Exception:
-        pil_font = ImageFont.load_default()
-
-    # optionally draw light background overlay so letters readable
-    # draw grid lines first (light)
+    # draw grid lines
     for i in range(size + 1):
         y = i * cell_px
         draw.line([(0, y), (out_px, y)], fill=line_color, width=line_width)
         x = i * cell_px
         draw.line([(x, 0), (x, out_px)], fill=line_color, width=line_width)
+
+    # font
+    font_size = int(cell_px * 0.6)
+    try:
+        pil_font = ImageFont.truetype("DejaVuSans-Bold.ttf", font_size)
+    except Exception:
+        pil_font = ImageFont.load_default()
 
     # draw letters centered
     for r in range(size):
@@ -192,6 +192,8 @@ def generate_page_pdf(names_list, meanings_list, page_num, grid):
     y = 760
     for i, (n, m) in enumerate(zip(names_list, meanings_list), start=1):
         line = f"{i}. {n} — {m}"
+        # draw in black for PDF
+        c.setFillColorRGB(0,0,0)
         c.drawString(30, y, line[:120])
         y -= 12
         if y < 120:
@@ -202,6 +204,7 @@ def generate_page_pdf(names_list, meanings_list, page_num, grid):
     c.setFont("Courier", 8)
     y = 750
     for row in grid:
+        c.setFillColorRGB(0,0,0)
         c.drawString(30, y, " ".join(row))
         y -= 8
         if y < 40:
@@ -210,43 +213,34 @@ def generate_page_pdf(names_list, meanings_list, page_num, grid):
     c.save()
     return filename
 
-# ----------------- Generate grid and overlay image bytes -----------------
+# ----------------- Generate grid and server-side PNG -----------------
 grid, skipped = generate_filled_grid(names, size=GRID_SIZE)
 if skipped:
     st.warning(f"Some words could not be placed and were skipped: {skipped}")
 
-# Build the PNG bytes (server-side) for download and also to embed as background image for the interactive HTML
 png_bytes = draw_overlay_image(grid, VISHNU_IMAGE_PATH, cell_px=CELL_PIX, line_color=(0,0,0), line_width=1)
+b64_png = base64.b64encode(png_bytes.getvalue()).decode('utf-8')
+data_uri = "data:image/png;base64," + b64_png
 
-# We will embed this PNG into the interactive HTML as a data URL to simplify client-side overlay
-b64_png = base64_png = None
-try:
-    import base64
-    b64_png = base64.b64encode(png_bytes.getvalue()).decode('utf-8')
-    base64_png = f"data:image/png;base64,{b64_png}"
-except Exception:
-    base64_png = None
-
-# ----------------- Build interactive HTML with JS -----------------
-# This HTML renders the PNG as background, draws a transparent clickable layer of cells,
-# handles selection, validating words, blue highlight for active cells,
-# green highlight + lock on found words, strike-through clues, sounds, confetti, and localStorage persistence.
-
-# Prepare uppercase words list for matching
-words_upper = [sanitize(w) for w in names]
-
-# Prepare clues html (client-side) and map index->word
-clues_html = ""
+# ----------------- Build clues HTML (wrapped) -----------------
+clues_html_parts = []
 for idx, (orig, meaning) in enumerate(zip(names, meanings)):
-    # wrap meaning for readability (wrap server-side for initial display too if needed)
     wrapped = "<br>".join(textwrap.wrap(meaning, width=40))
-    clues_html += f'<div class="clue" id="clue-{idx}"><span class="clue-text">{idx+1}. {orig}</span><div class="meaning">{wrapped}</div></div>\n'
+    # clue element has id clue-idx
+    part = '<div class="clue" id="clue-{}"><span class="clue-text">{}</span><div class="meaning">{}</div></div>'.format(idx, f"{idx+1}. {orig}", wrapped)
+    clues_html_parts.append(part)
+clues_html = "\n".join(clues_html_parts)
 
-# Build grid letters as JS 2D array
-grid_js_array = "[\n" + ",\n".join(["[" + ",".join(f"'{cell}'" for cell in row) + "]" for row in grid]) + "\n]"
+# ----------------- Build JS grid array safely -----------------
+grid_js_rows = []
+for row in grid:
+    # each cell needs to be a quoted letter
+    row_js = "[" + ",".join("'" + cell + "'" for cell in row) + "]"
+    grid_js_rows.append(row_js)
+grid_js_array = "[" + ",".join(grid_js_rows) + "]"
 
-# Interactive HTML/CSS/JS
-interactive_html = f"""
+# ----------------- Interactive HTML (no backticks, no f-string braces) -----------------
+interactive_template = """
 <!doctype html>
 <html>
 <head>
@@ -254,21 +248,22 @@ interactive_html = f"""
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vishnu Sahasranama Wordsearch - Interactive</title>
 <style>
-  body{{font-family: Arial, Helvetica, sans-serif; margin:8px;}}
-  .board-wrapper{{position:relative; width:960px; max-width:100%; margin:auto;}}
-  .bg-img{{width:100%; display:block;}}
-  .grid-layer{{position:absolute; top:0; left:0; width:100%; height:100%;}}
-  .cell{{position:absolute; box-sizing:border-box; border:1px solid rgba(0,0,0,0.12); display:flex; align-items:center; justify-content:center; font-weight:700; font-family:monospace; user-select:none; cursor:pointer;}}
-  .cell.active{{background:#2196F3; color:white;}}    /* blue */
-  .cell.found{{background:#4CAF50; color:white;}}     /* green */
-  .clues{{max-width:960px; margin:12px auto;}}
-  .clue{{padding:8px; border-bottom:1px solid #eee;}}
-  .clue.found .clue-text{{text-decoration:line-through; color:#2196F3; font-weight:bold;}}
-  .controls{{max-width:960px; margin:12px auto; display:flex; gap:8px;}}
-  .btn{{padding:8px 12px; border-radius:6px; background:#0d6efd; color:white; border:none; cursor:pointer;}}
-  @media (max-width:600px) {{
-    .board-wrapper{{width:100%}}
-  }}
+  body{font-family: Arial, Helvetica, sans-serif; margin:8px; background:#0b1220; color:white;}
+  .board-wrapper{position:relative; width:960px; max-width:100%; margin:auto; background:#000;}
+  .bg-img{width:100%; display:block;}
+  .grid-layer{position:absolute; top:0; left:0; width:100%; height:100%;}
+  .cell{position:absolute; box-sizing:border-box; border:1px solid rgba(255,255,255,0.06); display:flex; align-items:center; justify-content:center; font-weight:700; font-family:monospace; user-select:none; cursor:pointer; overflow:hidden; white-space:nowrap; line-height:1;}
+  .cell.active{background:#2196F3; color:white;}
+  .cell.found{background:#4CAF50; color:white;}
+  .clues{max-width:960px; margin:12px auto; color:white;}
+  .clue{padding:8px; border-bottom:1px solid rgba(255,255,255,0.06); color:white;}
+  .clue.found .clue-text{ text-decoration:line-through; color:#2196F3; font-weight:bold; }
+  .clue .meaning{ color: #ffffff; opacity:0.9; margin-top:4px; font-size:0.95em; }
+  .controls{max-width:960px; margin:12px auto; display:flex; gap:8px;}
+  .btn{padding:8px 12px; border-radius:6px; background:#0d6efd; color:white; border:none; cursor:pointer;}
+  @media (max-width:600px) {
+    .board-wrapper{width:100%}
+  }
 </style>
 </head>
 <body>
@@ -279,13 +274,13 @@ interactive_html = f"""
   </div>
 
   <div class="board-wrapper" id="board">
-    <img src="{base64_png if base64_png else ''}" class="bg-img" id="bg" />
+    <img src="__DATAURI__" class="bg-img" id="bg" />
     <div class="grid-layer" id="gridLayer"></div>
   </div>
 
   <div class="clues" id="clueList">
     <h3>Clues</h3>
-    {clues_html}
+    __CLUES_HTML__
   </div>
 
   <audio id="correctSound" preload="auto">
@@ -297,173 +292,162 @@ interactive_html = f"""
 
 <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
 <script>
-const GRID_SIZE = {GRID_SIZE};
-const CELL_PIX = {CELL_PIX};
-const grid = {grid_js_array};
-const words = {json.dumps(words_upper)};
+const GRID_SIZE = __GRID_SIZE__;
+const CELL_PIX = __CELL_PIX__;
+const grid = __GRID_JS__;
+const words = __WORDS__;
 const board = document.getElementById('board');
 const layer = document.getElementById('gridLayer');
 const bg = document.getElementById('bg');
 const correctSound = document.getElementById('correctSound');
 const wrongSound = document.getElementById('wrongSound');
 
-const foundKey = 'vishnu_found_page_{page}';
-let found = JSON.parse(localStorage.getItem(foundKey) || '[]'); // list of words found
-let active = []; // selected cells as [ [r,c], ... ]
+const foundKey = 'vishnu_found_page___PAGE___';
+let found = JSON.parse(localStorage.getItem(foundKey) || '[]');
+let active = [];
 
-// set up cell positions & elements
-function buildGrid(){{
+function buildGrid(){
   layer.innerHTML = '';
   const rect = bg.getBoundingClientRect();
   const w = rect.width;
   const h = rect.height;
   const cellW = w / GRID_SIZE;
   const cellH = h / GRID_SIZE;
-  for(let r=0;r<GRID_SIZE;r++){{
-    for(let c=0;c<GRID_SIZE;c++){{
-      const el = document.createElement('div');
+  for(var r=0;r<GRID_SIZE;r++){
+    for(var c=0;c<GRID_SIZE;c++){
+      var el = document.createElement('div');
       el.className = 'cell';
       el.dataset.r = r;
       el.dataset.c = c;
       el.textContent = grid[r][c];
-      el.style.width = cellW + 'px';
-      el.style.height = cellH + 'px';
+      el.style.width = (cellW) + 'px';
+      el.style.height = (cellH) + 'px';
       el.style.left = (c*cellW) + 'px';
       el.style.top = (r*cellH) + 'px';
       el.style.fontSize = Math.floor(cellW*0.45) + 'px';
-      el.id = el.id = "cell-" + r + "-" + c;
-      el.addEventListener('click', () => onCellClick(r,c));
+      el.id = 'cell-' + r + '-' + c;
+      (function(rr,cc){
+        el.addEventListener('click', function(){ onCellClick(rr,cc); });
+      })(r,c);
       layer.appendChild(el);
-    }}
-  }}
+    }
+  }
   applyFound();
-}}
+}
 
-function applyFound(){{
-  // mark found cells green
-  // found is list of objects: {{word: 'ABC', coords: [[r,c],...]}}
-  document.querySelectorAll('.cell').forEach(el => el.classList.remove('found','active'));
-  // re-mark found
-  for(const f of found){{
-    for(const [r,c] of f.coords){{
-      const id = "cell-" + r + "-" + c;
-      const el = document.getElementById(id);
-      if(el) el.classList.add('found');
-    }}
-    // strike clue
-    const idx = f.idx;
-    const clueEl = document.getElementById(`clue-${idx}`);
+function applyFound(){
+  var cells = document.querySelectorAll('.cell');
+  for(var i=0;i<cells.length;i++){ cells[i].classList.remove('found'); cells[i].classList.remove('active'); }
+  for(var fi=0;fi<found.length;fi++){
+    var f = found[fi];
+    for(var j=0;j<f.coords.length;j++){
+      var rc = f.coords[j];
+      var id = 'cell-' + rc[0] + '-' + rc[1];
+      var cel = document.getElementById(id);
+      if(cel) cel.classList.add('found');
+    }
+    var clueEl = document.getElementById('clue-' + f.idx);
     if(clueEl) clueEl.classList.add('found');
-  }}
-}}
+  }
+}
 
-function onCellClick(r,c){{
-  const id = "cell-" + r + "-" + c;
-  const el = document.getElementById(id);
-  if(el.classList.contains('found')) return; // locked
-  // toggle cell in active selection
-  const foundIndex = active.findIndex(([rr,cc]) => rr===r && cc===c);
-  if(foundIndex >= 0) {{
-    active.splice(foundIndex,1);
+function onCellClick(r,c){
+  var el = document.getElementById('cell-' + r + '-' + c);
+  if(!el) return;
+  if(el.classList.contains('found')) return;
+  // toggle
+  var idx = -1;
+  for(var i=0;i<active.length;i++){ if(active[i][0]===r && active[i][1]===c){ idx = i; break; } }
+  if(idx >= 0){
+    active.splice(idx,1);
     el.classList.remove('active');
-  }} else {{
+  } else {
     active.push([r,c]);
     el.classList.add('active');
-  }}
+  }
   checkActiveWord();
-}}
+}
 
-function coordsToWord(coords){{
-  return coords.map(([r,c]) => grid[r][c]).join('');
-}}
+function coordsToWord(coords){
+  var s = '';
+  for(var i=0;i<coords.length;i++){ s += grid[coords[i][0]][coords[i][1]]; }
+  return s;
+}
 
-function coordsToReversedWord(coords){{
-  return coords.map(([r,c]) => grid[r][c]).reverse().join('');
-}}
-
-// attempt to match current selection to any word (forward or backward)
-// Accept non-contiguous selection only if they form straight line; here we require linear path
-function isLinear(coords){{
+function isLinear(coords){
   if(coords.length < 2) return true;
-  const dr = coords[1][0]-coords[0][0];
-  const dc = coords[1][1]-coords[0][1];
-  for(let i=2;i<coords.length;i++){{
-    if(coords[i][0]-coords[i-1][0] !== dr || coords[i][1]-coords[i-1][1] !== dc) return false;
-  }}
+  var dr = coords[1][0] - coords[0][0];
+  var dc = coords[1][1] - coords[0][1];
+  for(var i=2;i<coords.length;i++){
+    if(coords[i][0] - coords[i-1][0] !== dr || coords[i][1] - coords[i-1][1] !== dc) return false;
+  }
   return true;
-}}
+}
 
-function checkActiveWord(){{
+function checkActiveWord(){
   if(active.length < 2) return;
-  if(!isLinear(active)) return; // require straight line selection
-  const w = coordsToWord(active);
-  const wr = w.split('').reverse().join('');
-  let matchedIdx = -1;
-  for(let i=0;i<words.length;i++){{
-    if(words[i] === w || words[i] === wr){{ matchedIdx = i; break; }}
-  }}
-  if(matchedIdx >= 0){{
-    // record found coords (normalize order to match word direction)
-    const coords = active.slice();
-    if(words[matchedIdx] !== w) coords.reverse(); // ensure coords correspond to forward word
-    found.push({{word: words[matchedIdx], coords: coords, idx: matchedIdx}});
+  if(!isLinear(active)) return;
+  var w = coordsToWord(active);
+  var wr = w.split('').reverse().join('');
+  var matchedIdx = -1;
+  for(var i=0;i<words.length;i++){ if(words[i] === w || words[i] === wr){ matchedIdx = i; break; } }
+  if(matchedIdx >= 0){
+    var coords = active.slice();
+    if(words[matchedIdx] !== w) coords.reverse();
+    found.push({word: words[matchedIdx], coords: coords, idx: matchedIdx});
     localStorage.setItem(foundKey, JSON.stringify(found));
-    // mark found cells
-    for(const [r,c] of coords){{
-      const el = document.getElementById("cell-" + r + "-" + c);
-      if(el){{ el.classList.remove('active'); el.classList.add('found'); }}
-    }}
-    // strike clue
-    const clueEl = document.getElementById("clue-" + matchedIdx);
-    if(clueEl) clueEl.classList.add('found');
-    // play sound + confetti if page done
-    try{{ correctSound.play(); }}catch(e){{}}
+    for(var k=0;k<coords.length;k++){
+      var id = 'cell-' + coords[k][0] + '-' + coords[k][1];
+      var elc = document.getElementById(id);
+      if(elc){ elc.classList.remove('active'); elc.classList.add('found'); }
+    }
+    var clueEl2 = document.getElementById('clue-' + matchedIdx);
+    if(clueEl2) clueEl2.classList.add('found');
+    try{ correctSound.play(); }catch(e){}
     active = [];
-    if(found.length === words.length) {{
-      confetti({{particleCount:400, spread:160}});
-      setTimeout(()=>alert('🎉 All words found on this page!'), 200);
-    }}
-  }} else {{
-    // optional negative feedback (play wrong sound)
-    // wrongSound.play();
-  }}
-}}
+    if(found.length === words.length){
+      confetti({particleCount:400, spread:160});
+      setTimeout(function(){ alert('🎉 All words found on this page!'); }, 200);
+    }
+  } else {
+    // Optional wrong feedback: wrongSound.play();
+  }
+}
 
-// controls
-document.getElementById('resetBtn').addEventListener('click', () => {{
+document.getElementById('resetBtn').addEventListener('click', function(){
   active = [];
-  document.querySelectorAll('.cell.active').forEach(e => e.classList.remove('active'));
-}});
-document.getElementById('clearFoundBtn').addEventListener('click', () => {{
+  var act = document.querySelectorAll('.cell.active');
+  for(var i=0;i<act.length;i++) act[i].classList.remove('active');
+});
+
+document.getElementById('clearFoundBtn').addEventListener('click', function(){
   found = [];
   localStorage.removeItem(foundKey);
-  document.querySelectorAll('.clue.found').forEach(e=>e.classList.remove('found'));
-  document.querySelectorAll('.cell.found').forEach(e=>e.classList.remove('found'));
-}});
-document.getElementById('downloadPngBtn').addEventListener('click', () => {{
-  // download the base PNG we embedded
-  const link = document.createElement('a');
-  link.href = '{base64_png if base64_png else ''}';
-  link.download = 'vishnu_crossword_page_{page}.png';
-  link.click();
-}});
+  var els = document.querySelectorAll('.clue.found'); for(var i=0;i<els.length;i++) els[i].classList.remove('found');
+  var els2 = document.querySelectorAll('.cell.found'); for(var i=0;i<els2.length;i++) els2[i].classList.remove('found');
+});
 
-// initial build after bg loads
-bg.addEventListener('load', () => {{
-  buildGrid();
-}});
+document.getElementById('downloadPngBtn').addEventListener('click', function(){
+  var link = document.createElement('a'); link.href = '__DATAURI__'; link.download = 'vishnu_crossword_page___PAGE___.png'; link.click();
+});
 
-// if bg already loaded (data-uri), build immediately
+bg.addEventListener('load', function(){ buildGrid(); });
 if(bg.complete) buildGrid();
-
-window.addEventListener('resize', () => {{
-  // rebuild positions on resize
-  buildGrid();
-}});
+window.addEventListener('resize', function(){ buildGrid(); });
 </script>
 </body>
 </html>
 """
+
+# Now replace placeholders
+interactive_html = interactive_template.replace("__DATAURI__", data_uri)
+interactive_html = interactive_html.replace("__CLUES_HTML__", clues_html)
+interactive_html = interactive_html.replace("__GRID_SIZE__", str(GRID_SIZE))
+interactive_html = interactive_html.replace("__CELL_PIX__", str(CELL_PIX))
+interactive_html = interactive_html.replace("__GRID_JS__", grid_js_array)
+interactive_html = interactive_html.replace("__WORDS__", json.dumps([sanitize(w) for w in names]))
+interactive_html = interactive_html.replace("___PAGE___", str(page))
+interactive_html = interactive_html.replace("__PAGE__", str(page))  # there are two placeholder variants
 
 # ----------------- Render in Streamlit -----------------
 st.title("🔱 Vishnu Sahasranama — Interactive Wordsearch (40×40)")
@@ -482,12 +466,4 @@ with open(pdf_file, "rb") as f:
 if skipped:
     st.warning("Skipped (could not be placed): " + ", ".join(skipped))
 
-# ----------------- Notes -----------------
-st.info("Click cells directly in the crossword. Selected cells highlight blue; when a word is matched the whole word will lock green and the clue will be struck through in blue. Progress is saved in your browser's localStorage for this page.")
-
-
-
-
-
-
-
+st.info("Click cells directly in the crossword. Selected cells highlight blue; when a word is matched the whole word will lock green and the clue will be struck through in blue. On-screen clues are white for visibility; downloaded PDFs are rendered in black.")
