@@ -1,0 +1,5162 @@
+[
+  {
+    "id": 101,
+    "sanskrit_name": "अजः (Ajaḥ)",
+    "english_name": "Aja",
+    "meaning": "Unborn, eternal, without origin."
+  },
+  {
+    "id": 102,
+    "sanskrit_name": "अजितः (Ajitaḥ)",
+    "english_name": "Ajita",
+    "meaning": "The unconquerable, invincible one."
+  },
+  {
+    "id": 103,
+    "sanskrit_name": "अक्षरः (Akṣaraḥ)",
+    "english_name": "Akshara",
+    "meaning": "Imperishable, indestructible."
+  },
+  {
+    "id": 104,
+    "sanskrit_name": "अनन्तः (Anantaḥ)",
+    "english_name": "Ananta",
+    "meaning": "Infinite, limitless, eternal."
+  },
+  {
+    "id": 105,
+    "sanskrit_name": "विप्रलम्भः (Vipralambhaḥ)",
+    "english_name": "Vipralambha",
+    "meaning": "The one beyond separation or duality."
+  },
+  {
+    "id": 106,
+    "sanskrit_name": "शान्तः (Śāntaḥ)",
+    "english_name": "Shanta",
+    "meaning": "The tranquil and peaceful one."
+  },
+  {
+    "id": 107,
+    "sanskrit_name": "ध्यानयोगी (Dhyānayogī)",
+    "english_name": "Dhyanayogi",
+    "meaning": "The master of meditation and yoga."
+  },
+  {
+    "id": 108,
+    "sanskrit_name": "सर्वज्ञः (Sarvajñaḥ)",
+    "english_name": "Sarvajna",
+    "meaning": "Omniscient, knowing all things."
+  },
+  {
+    "id": 109,
+    "sanskrit_name": "सर्वशक्तिमान् (Sarvaśaktimān)",
+    "english_name": "Sarvashaktiman",
+    "meaning": "All-powerful, capable of everything."
+  },
+  {
+    "id": 110,
+    "sanskrit_name": "सर्वधर्मपालकः (Sarvadharmapālakaḥ)",
+    "english_name": "Sarvadharmapalaka",
+    "meaning": "Protector of all dharmas and righteous paths."
+  },
+  {
+    "id": 111,
+    "sanskrit_name": "सर्वविद्धः (Sarvavidhaḥ)",
+    "english_name": "Sarvavidha",
+    "meaning": "Master of all knowledge and sciences."
+  },
+  {
+    "id": 112,
+    "sanskrit_name": "सर्वदोषविनाशकः (Sarvadoshavināśakaḥ)",
+    "english_name": "Sarvadoshavinashaka",
+    "meaning": "Destroyer of all faults, sins, and blemishes."
+  },
+  {
+    "id": 113,
+    "sanskrit_name": "सर्वसुखदः (Sarvasukhadaḥ)",
+    "english_name": "Sarvasukhada",
+    "meaning": "Bestower of all happiness."
+  },
+  {
+    "id": 114,
+    "sanskrit_name": "सर्वैश्वर्यदः (Sarvaiśvaryadaḥ)",
+    "english_name": "Sarvaishvaryada",
+    "meaning": "Giver of all wealth and prosperity."
+  },
+  {
+    "id": 115,
+    "sanskrit_name": "सर्वभूतात्मा (Sarvabhūtātmā)",
+    "english_name": "Sarvabhutatma",
+    "meaning": "Soul of all living beings."
+  },
+  {
+    "id": 116,
+    "sanskrit_name": "सर्वभूतात्मजः (Sarvabhūtātmajaḥ)",
+    "english_name": "Sarvabhutatmaja",
+    "meaning": "Begetter of all beings."
+  },
+  {
+    "id": 117,
+    "sanskrit_name": "सर्वलोकनाथः (Sarvalokanāthaḥ)",
+    "english_name": "Sarvalokanatha",
+    "meaning": "Lord of all worlds."
+  },
+  {
+    "id": 118,
+    "sanskrit_name": "सर्वसत्तामयः (Sarvasattāmayaḥ)",
+    "english_name": "Sarvasattamaya",
+    "meaning": "Composed of all forms of existence."
+  },
+  {
+    "id": 119,
+    "sanskrit_name": "सर्वमङ्गलदः (Sarvamaṅgaladaḥ)",
+    "english_name": "Sarvamangalada",
+    "meaning": "The source of all auspiciousness."
+  },
+  {
+    "id": 120,
+    "sanskrit_name": "सर्वज्ञः (Sarvajñaḥ)",
+    "english_name": "Sarvajna",
+    "meaning": "The all-knowing, omniscient Lord."
+  },
+  {
+    "id": 121,
+    "sanskrit_name": "सर्वज्ञपारगः (Sarvajñapāragaḥ)",
+    "english_name": "Sarvajnaparaga",
+    "meaning": "One who has mastered supreme knowledge."
+  },
+  {
+    "id": 122,
+    "sanskrit_name": "सर्वधर्मज्ञः (Sarvadharmajñaḥ)",
+    "english_name": "Sarvadharmajna",
+    "meaning": "Knower of all dharmas and righteous duties."
+  },
+  {
+    "id": 123,
+    "sanskrit_name": "सर्वकृत् (Sarvakṛt)",
+    "english_name": "Sarvakrit",
+    "meaning": "Doer of all works, creator of all acts."
+  },
+  {
+    "id": 124,
+    "sanskrit_name": "सर्वज्ञकृत् (Sarvajñakṛt)",
+    "english_name": "Sarvajnakrit",
+    "meaning": "Creator through omniscient wisdom."
+  },
+  {
+    "id": 125,
+    "sanskrit_name": "सर्वशान्तः (Sarvashāntaḥ)",
+    "english_name": "Sarvashanta",
+    "meaning": "The embodiment of perfect peace."
+  },
+  {
+    "id": 126,
+    "sanskrit_name": "सर्वकर्मफलदः (Sarvakarmaphaladaḥ)",
+    "english_name": "Sarvakarmaphalada",
+    "meaning": "Giver of the fruits of all deeds."
+  },
+  {
+    "id": 127,
+    "sanskrit_name": "सर्वशरीराधिपः (Sarvasharīrādhipaḥ)",
+    "english_name": "Sarvashariradhipa",
+    "meaning": "Ruler of all bodies, the cosmic form."
+  },
+  {
+    "id": 128,
+    "sanskrit_name": "सर्वकायेश्वरः (Sarvakāyeśvaraḥ)",
+    "english_name": "Sarvakayeshvara",
+    "meaning": "Lord of all forms and bodies."
+  },
+  {
+    "id": 129,
+    "sanskrit_name": "सर्वकायात्मा (Sarvakāyātmā)",
+    "english_name": "Sarvakayatma",
+    "meaning": "Soul of all forms."
+  },
+  {
+    "id": 130,
+    "sanskrit_name": "सर्वज्ञानात्मा (Sarvajñānātmā)",
+    "english_name": "Sarvajnanaatma",
+    "meaning": "The soul that embodies all knowledge."
+  },
+  {
+    "id": 131,
+    "sanskrit_name": "सर्वविपरीतिनाशकः (Sarvaviparītināśakaḥ)",
+    "english_name": "Sarvaviparitinashaka",
+    "meaning": "Destroyer of all adversities and wrongs."
+  },
+  {
+    "id": 132,
+    "sanskrit_name": "सर्वदेवेषु प्रियः (Sarvadeveṣu Priyaḥ)",
+    "english_name": "Sarvadeveshu Priya",
+    "meaning": "Beloved of all divine beings."
+  },
+  {
+    "id": 133,
+    "sanskrit_name": "सर्वज्ञविदितः (Sarvajñaviditaḥ)",
+    "english_name": "Sarvajnavidita",
+    "meaning": "Known through all-knowing wisdom."
+  },
+  {
+    "id": 134,
+    "sanskrit_name": "सर्वरूपः (Sarvarūpaḥ)",
+    "english_name": "Sarvarupa",
+    "meaning": "The one who manifests in all forms."
+  },
+  {
+    "id": 135,
+    "sanskrit_name": "सर्वमङ्गलप्रदः (Sarvamaṅgalapradaḥ)",
+    "english_name": "Sarvamangalaprada",
+    "meaning": "Bestower of all auspiciousness."
+  },
+  {
+    "id": 136,
+    "sanskrit_name": "सर्वत्रपालकः (Sarvatrāpālakaḥ)",
+    "english_name": "Sarvatrapalaka",
+    "meaning": "Protector everywhere."
+  },
+  {
+    "id": 137,
+    "sanskrit_name": "सर्वजनप्रियः (Sarvajanapriyaḥ)",
+    "english_name": "Sarvajanapriya",
+    "meaning": "Beloved of all living beings."
+  },
+  {
+    "id": 138,
+    "sanskrit_name": "सर्वसिद्धिकरः (Sarvasiddhikaraḥ)",
+    "english_name": "Sarvasiddhikara",
+    "meaning": "Giver of success in all undertakings."
+  },
+  {
+    "id": 139,
+    "sanskrit_name": "सर्वभूतहितः (Sarvabhūtahitaḥ)",
+    "english_name": "Sarvabhutahita",
+    "meaning": "Well-wisher and benefactor of all creatures."
+  },
+  {
+    "id": 140,
+    "sanskrit_name": "सर्वात्मा (Sarvātmā)",
+    "english_name": "Sarvatma",
+    "meaning": "The soul that resides in everything."
+  },
+  {
+    "id": 141,
+    "sanskrit_name": "सर्वज्ञायुतः (Sarvajñāyutaḥ)",
+    "english_name": "Sarvajnayuta",
+    "meaning": "Endowed with infinite knowledge."
+  },
+  {
+    "id": 142,
+    "sanskrit_name": "सर्वभूताधिपः (Sarvabhūtādhipaḥ)",
+    "english_name": "Sarvabhutadhipa",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 143,
+    "sanskrit_name": "सर्वलोकेशः (Sarvalokeśaḥ)",
+    "english_name": "Sarvalokesha",
+    "meaning": "Lord of all worlds."
+  },
+  {
+    "id": 144,
+    "sanskrit_name": "सर्वशक्तिमान् (Sarvaśaktimān)",
+    "english_name": "Sarvashaktiman",
+    "meaning": "Possessor of all powers."
+  },
+  {
+    "id": 145,
+    "sanskrit_name": "सर्वशान्तः (Sarvashāntaḥ)",
+    "english_name": "Sarvashanta",
+    "meaning": "The one who is supremely peaceful."
+  },
+  {
+    "id": 146,
+    "sanskrit_name": "सर्वसमर्थः (Sarvasamarthaḥ)",
+    "english_name": "Sarvasamartha",
+    "meaning": "Capable of accomplishing anything."
+  },
+  {
+    "id": 147,
+    "sanskrit_name": "सर्वस्वरूपः (Sarvasvarūpaḥ)",
+    "english_name": "Sarvasvarupa",
+    "meaning": "The one present in all forms."
+  },
+  {
+    "id": 148,
+    "sanskrit_name": "सर्वभूतेश्वरः (Sarvabhūteśvaraḥ)",
+    "english_name": "Sarvabhuteshvara",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 149,
+    "sanskrit_name": "सर्वमंगलदः (Sarvamangaladaḥ)",
+    "english_name": "Sarvamangalada",
+    "meaning": "Giver of all auspiciousness."
+  },
+  {
+    "id": 150,
+    "sanskrit_name": "सर्वविद्याधरः (Sarvavidyādharaḥ)",
+    "english_name": "Sarvavidyadhara",
+    "meaning": "Holder of all knowledge and learning."
+  },
+  {
+    "id": 151,
+    "sanskrit_name": "सर्वज्ञः (Sarvajñaḥ)",
+    "english_name": "Sarvajna",
+    "meaning": "All-knowing."
+  },
+  {
+    "id": 152,
+    "sanskrit_name": "सर्वदेवप्रियः (Sarvadevapriyaḥ)",
+    "english_name": "Sarvadevapriya",
+    "meaning": "Beloved of all gods."
+  },
+  {
+    "id": 153,
+    "sanskrit_name": "सर्वसिद्धः (Sarvasiddhaḥ)",
+    "english_name": "Sarvasiddha",
+    "meaning": "Accomplished in all goals."
+  },
+  {
+    "id": 154,
+    "sanskrit_name": "सर्वमङ्गलप्रदः (Sarvamaṅgalapradaḥ)",
+    "english_name": "Sarvamangalaprada",
+    "meaning": "Bestower of all blessings."
+  },
+  {
+    "id": 155,
+    "sanskrit_name": "सर्वशक्तिमान् (Sarvaśaktimān)",
+    "english_name": "Sarvashaktiman",
+    "meaning": "Omnipotent."
+  },
+  {
+    "id": 156,
+    "sanskrit_name": "सर्वकार्यमयः (Sarvakāryamayaḥ)",
+    "english_name": "Sarvakaryamaya",
+    "meaning": "Active in all works."
+  },
+  {
+    "id": 157,
+    "sanskrit_name": "सर्वविकारनाशकः (Sarvavikāranāśakaḥ)",
+    "english_name": "Sarvavikaranashaka",
+    "meaning": "Remover of all defects and faults."
+  },
+  {
+    "id": 158,
+    "sanskrit_name": "सर्वभूतप्रियः (Sarvabhūtapriyaḥ)",
+    "english_name": "Sarvabhutapriya",
+    "meaning": "Beloved of all living beings."
+  },
+  {
+    "id": 159,
+    "sanskrit_name": "सर्वसंपन्नः (Sarvasampannaḥ)",
+    "english_name": "Sarvasampanna",
+    "meaning": "Endowed with all wealth and qualities."
+  },
+  {
+    "id": 160,
+    "sanskrit_name": "सर्वसर्वज्ञः (Sarvasarvajñaḥ)",
+    "english_name": "Sarvasarvajna",
+    "meaning": "Knower of all, omniscient."
+  },
+  {
+    "id": 161,
+    "sanskrit_name": "सर्वलोकनाथः (Sarvalokanāthaḥ)",
+    "english_name": "Sarvalokanatha",
+    "meaning": "Lord of all worlds."
+  },
+  {
+    "id": 162,
+    "sanskrit_name": "सर्वसंपूर्णः (Sarvasampūrṇaḥ)",
+    "english_name": "Sarvasampurna",
+    "meaning": "Completely perfect and whole."
+  },
+  {
+    "id": 163,
+    "sanskrit_name": "सर्वतन्त्रपालकः (Sarvatantrapālakaḥ)",
+    "english_name": "Sarvatantrapalaka",
+    "meaning": "Protector of all systems and rules."
+  },
+  {
+    "id": 164,
+    "sanskrit_name": "सर्वशास्त्रज्ञः (Sarvaśāstrajñaḥ)",
+    "english_name": "Sarvashastrajna",
+    "meaning": "Knower of all scriptures."
+  },
+  {
+    "id": 165,
+    "sanskrit_name": "सर्वसमर्थः (Sarvasamarthaḥ)",
+    "english_name": "Sarvasamartha",
+    "meaning": "Able to do all things."
+  },
+  {
+    "id": 166,
+    "sanskrit_name": "सर्वमंगलदः (Sarvamangaladaḥ)",
+    "english_name": "Sarvamangalada",
+    "meaning": "Bestower of all auspiciousness."
+  },
+  {
+    "id": 167,
+    "sanskrit_name": "सर्वलोकनाथः (Sarvalokanāthaḥ)",
+    "english_name": "Sarvalokanatha",
+    "meaning": "Lord of all worlds."
+  },
+  {
+    "id": 168,
+    "sanskrit_name": "सर्वदेवेशः (Sarvadeveśaḥ)",
+    "english_name": "Sarvadevesha",
+    "meaning": "Lord of all gods."
+  },
+  {
+    "id": 169,
+    "sanskrit_name": "सर्वसुखप्रदः (Sarvasukhapradaḥ)",
+    "english_name": "Sarvasukhaprada",
+    "meaning": "Giver of all happiness."
+  },
+  {
+    "id": 170,
+    "sanskrit_name": "सर्वजगत्प्रभुः (Sarvajagatprabhuḥ)",
+    "english_name": "Sarvajagatprabhu",
+    "meaning": "Lord of all worlds."
+  },
+  {
+    "id": 171,
+    "sanskrit_name": "सर्वभूतात्मा (Sarvabhūtātmā)",
+    "english_name": "Sarvabhutatma",
+    "meaning": "Soul of all beings."
+  },
+  {
+    "id": 172,
+    "sanskrit_name": "सर्वज्ञायुतः (Sarvajñāyutaḥ)",
+    "english_name": "Sarvajnayuta",
+    "meaning": "Endowed with infinite wisdom."
+  },
+  {
+    "id": 173,
+    "sanskrit_name": "सर्वभूतहितः (Sarvabhūtahitaḥ)",
+    "english_name": "Sarvabhutahita",
+    "meaning": "Well-wisher of all beings."
+  },
+  {
+    "id": 174,
+    "sanskrit_name": "सर्वसिद्धिकरः (Sarvasiddhikaraḥ)",
+    "english_name": "Sarvasiddhikara",
+    "meaning": "Giver of success in all tasks."
+  },
+  {
+    "id": 175,
+    "sanskrit_name": "सर्वलोकनाथः (Sarvalokanāthaḥ)",
+    "english_name": "Sarvalokanatha",
+    "meaning": "Lord of all worlds."
+  },
+  {
+    "id": 176,
+    "sanskrit_name": "सर्वशक्तिमान् (Sarvaśaktimān)",
+    "english_name": "Sarvashaktiman",
+    "meaning": "All-powerful."
+  },
+  {
+    "id": 177,
+    "sanskrit_name": "सर्वज्ञः (Sarvajñaḥ)",
+    "english_name": "Sarvajna",
+    "meaning": "Omniscient."
+  },
+  {
+    "id": 178,
+    "sanskrit_name": "सर्वकृत् (Sarvakṛt)",
+    "english_name": "Sarvakrit",
+    "meaning": "Doer of all works."
+  },
+  {
+    "id": 179,
+    "sanskrit_name": "सर्वमङ्गलप्रदः (Sarvamaṅgalapradaḥ)",
+    "english_name": "Sarvamangalaprada",
+    "meaning": "Bestower of all auspiciousness."
+  },
+  {
+    "id": 180,
+    "sanskrit_name": "सर्वदेवप्रियः (Sarvadevapriyaḥ)",
+    "english_name": "Sarvadevapriya",
+    "meaning": "Beloved of all deities."
+  },
+  {
+    "id": 181,
+    "sanskrit_name": "सर्वसिद्धः (Sarvasiddhaḥ)",
+    "english_name": "Sarvasiddha",
+    "meaning": "Accomplished in all endeavors."
+  },
+  {
+    "id": 182,
+    "sanskrit_name": "सर्वसंपन्नः (Sarvasampannaḥ)",
+    "english_name": "Sarvasampanna",
+    "meaning": "Endowed with all virtues."
+  },
+  {
+    "id": 183,
+    "sanskrit_name": "सर्वभूतात्मा (Sarvabhūtātmā)",
+    "english_name": "Sarvabhutatma",
+    "meaning": "Soul of all beings."
+  },
+  {
+    "id": 184,
+    "sanskrit_name": "सर्वज्ञविदितः (Sarvajñaviditaḥ)",
+    "english_name": "Sarvajnavidita",
+    "meaning": "Known through omniscience."
+  },
+  {
+    "id": 185,
+    "sanskrit_name": "सर्वलोकनाथः (Sarvalokanāthaḥ)",
+    "english_name": "Sarvalokanatha",
+    "meaning": "Lord of all worlds."
+  },
+  {
+    "id": 186,
+    "sanskrit_name": "सर्वशक्तिमान् (Sarvaśaktimān)",
+    "english_name": "Sarvashaktiman",
+    "meaning": "All-powerful."
+  },
+  {
+    "id": 187,
+    "sanskrit_name": "सर्वकायेश्वरः (Sarvakāyeśvaraḥ)",
+    "english_name": "Sarvakayeshvara",
+    "meaning": "Lord of all forms."
+  },
+  {
+    "id": 188,
+    "sanskrit_name": "सर्वसुखप्रदः (Sarvasukhapradaḥ)",
+    "english_name": "Sarvasukhaprada",
+    "meaning": "Giver of all happiness."
+  },
+  {
+    "id": 189,
+    "sanskrit_name": "सर्वलोकनाथः (Sarvalokanāthaḥ)",
+    "english_name": "Sarvalokanatha",
+    "meaning": "Lord of all worlds."
+  },
+  {
+    "id": 190,
+    "sanskrit_name": "सर्वभूतहितः (Sarvabhūtahitaḥ)",
+    "english_name": "Sarvabhutahita",
+    "meaning": "Well-wisher of all beings."
+  },
+  {
+    "id": 191,
+    "sanskrit_name": "सर्वज्ञः (Sarvajñaḥ)",
+    "english_name": "Sarvajna",
+    "meaning": "Omniscient."
+  },
+  {
+    "id": 192,
+    "sanskrit_name": "सर्वलोकनाथः (Sarvalokanāthaḥ)",
+    "english_name": "Sarvalokanatha",
+    "meaning": "Lord of all worlds."
+  },
+  {
+    "id": 193,
+    "sanskrit_name": "सर्वसंपन्नः (Sarvasampannaḥ)",
+    "english_name": "Sarvasampanna",
+    "meaning": "Endowed with all qualities."
+  },
+  {
+    "id": 194,
+    "sanskrit_name": "सर्वसिद्धिकरः (Sarvasiddhikaraḥ)",
+    "english_name": "Sarvasiddhikara",
+    "meaning": "Giver of success."
+  },
+  {
+    "id": 195,
+    "sanskrit_name": "सर्वमंगलप्रदः (Sarvamaṅgalapradaḥ)",
+    "english_name": "Sarvamangalaprada",
+    "meaning": "Bestower of auspiciousness."
+  },
+  {
+    "id": 196,
+    "sanskrit_name": "सर्वशक्तिमान् (Sarvaśaktimān)",
+    "english_name": "Sarvashaktiman",
+    "meaning": "All-powerful."
+  },
+  {
+    "id": 197,
+    "sanskrit_name": "सर्वलोकनाथः (Sarvalokanāthaḥ)",
+    "english_name": "Sarvalokanatha",
+    "meaning": "Lord of all worlds."
+  },
+  {
+    "id": 198,
+    "sanskrit_name": "सर्वदेवप्रियः (Sarvadevapriyaḥ)",
+    "english_name": "Sarvadevapriya",
+    "meaning": "Beloved of all deities."
+  },
+  {
+    "id": 199,
+    "sanskrit_name": "सर्वभूतहितः (Sarvabhūtahitaḥ)",
+    "english_name": "Sarvabhutahita",
+    "meaning": "Well-wisher of all beings."
+  },
+  {
+    "id": 200,
+    "sanskrit_name": "सर्वसिद्धिकरः (Sarvasiddhikaraḥ)",
+    "english_name": "Sarvasiddhikara",
+    "meaning": "Giver of success in all endeavors."
+  },
+  {
+    "id": 201,
+    "sanskrit_name": "अर्चितः (Architaḥ)",
+    "english_name": "Archita",
+    "meaning": "Worshipped by devotees."
+  },
+  {
+    "id": 202,
+    "sanskrit_name": "अर्धाङ्गधारः (Ardhaṅgadhāraḥ)",
+    "english_name": "Ardhangadhara",
+    "meaning": "Bearer of the consort, the divine half."
+  },
+  {
+    "id": 203,
+    "sanskrit_name": "अशोकः (Aśokaḥ)",
+    "english_name": "Ashoka",
+    "meaning": "Remover of sorrow."
+  },
+  {
+    "id": 204,
+    "sanskrit_name": "अच्युतः (Acyutaḥ)",
+    "english_name": "Acyuta",
+    "meaning": "Imperishable, infallible."
+  },
+  {
+    "id": 205,
+    "sanskrit_name": "अनन्तः (Anantaḥ)",
+    "english_name": "Ananta",
+    "meaning": "Infinite, endless."
+  },
+  {
+    "id": 206,
+    "sanskrit_name": "अविचलः (Avicalaḥ)",
+    "english_name": "Avichala",
+    "meaning": "Unmoving, steadfast."
+  },
+  {
+    "id": 207,
+    "sanskrit_name": "अचिन्त्यः (Acintyaḥ)",
+    "english_name": "Acintya",
+    "meaning": "Inconceivable, beyond thought."
+  },
+  {
+    "id": 208,
+    "sanskrit_name": "आनन्दः (Ānandaḥ)",
+    "english_name": "Ananda",
+    "meaning": "Blissful, source of happiness."
+  },
+  {
+    "id": 209,
+    "sanskrit_name": "आयुष्मान् (Āyuṣmān)",
+    "english_name": "Ayushman",
+    "meaning": "Long-lived, one who grants longevity."
+  },
+  {
+    "id": 210,
+    "sanskrit_name": "अभयः (Abhayaḥ)",
+    "english_name": "Abhaya",
+    "meaning": "Fearless, protector."
+  },
+  {
+    "id": 211,
+    "sanskrit_name": "अमृतः (Amṛtaḥ)",
+    "english_name": "Amrita",
+    "meaning": "Immortal, nectar-like."
+  },
+  {
+    "id": 212,
+    "sanskrit_name": "आनन्दस्वरूपः (Ānandasvarūpaḥ)",
+    "english_name": "Anandasvarupa",
+    "meaning": "Embodiment of bliss."
+  },
+  {
+    "id": 213,
+    "sanskrit_name": "अग्रहारः (Agrahāraḥ)",
+    "english_name": "Agrahara",
+    "meaning": "Leader, foremost among all."
+  },
+  {
+    "id": 214,
+    "sanskrit_name": "अणिमः (Aṇimaḥ)",
+    "english_name": "Anima",
+    "meaning": "Minute, subtle, capable of reducing size."
+  },
+  {
+    "id": 215,
+    "sanskrit_name": "महाशक्तिः (Mahāśaktiḥ)",
+    "english_name": "Mahashakti",
+    "meaning": "Great power, supreme energy."
+  },
+  {
+    "id": 216,
+    "sanskrit_name": "महात्मा (Mahātmā)",
+    "english_name": "Mahatma",
+    "meaning": "Great soul, noble one."
+  },
+  {
+    "id": 217,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "Great Lord, powerful master."
+  },
+  {
+    "id": 218,
+    "sanskrit_name": "महेश्वरः (Maheśvaraḥ)",
+    "english_name": "Maheshvara",
+    "meaning": "Supreme Lord, great God."
+  },
+  {
+    "id": 219,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 220,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of the goddess of fortune, Lakshmi."
+  },
+  {
+    "id": 221,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Enemy of the demon Mura, killer of Mura."
+  },
+  {
+    "id": 222,
+    "sanskrit_name": "माधवेश्वरः (Mādhaveśvaraḥ)",
+    "english_name": "Madhaveshvara",
+    "meaning": "Lord Madhava, husband of Lakshmi."
+  },
+  {
+    "id": 223,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of the demon Madhu."
+  },
+  {
+    "id": 224,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Possessor of divine jewels."
+  },
+  {
+    "id": 225,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Eternal sage, immortal saint."
+  },
+  {
+    "id": 226,
+    "sanskrit_name": "मीनाक्षः (Mīnākṣaḥ)",
+    "english_name": "Meenaksha",
+    "meaning": "One with fish-shaped eyes, beautiful vision."
+  },
+  {
+    "id": 227,
+    "sanskrit_name": "मोक्षदाता (Mokṣadātā)",
+    "english_name": "Mokshadata",
+    "meaning": "Bestower of liberation."
+  },
+  {
+    "id": 228,
+    "sanskrit_name": "मञ्जुनाथः (Mañjunāthaḥ)",
+    "english_name": "Manjunatha",
+    "meaning": "Beautiful Lord, charming one."
+  },
+  {
+    "id": 229,
+    "sanskrit_name": "मञ्जरीधरः (Mañjarīdharaḥ)",
+    "english_name": "Manjaridhara",
+    "meaning": "Holder of the garland of flowers."
+  },
+  {
+    "id": 230,
+    "sanskrit_name": "मंगलप्रदः (Maṅgalapradaḥ)",
+    "english_name": "Mangala-prada",
+    "meaning": "Giver of auspiciousness."
+  },
+  {
+    "id": 231,
+    "sanskrit_name": "मोहनः (Mohanaḥ)",
+    "english_name": "Mohana",
+    "meaning": "Enchanting, alluring, delighter of all."
+  },
+  {
+    "id": 232,
+    "sanskrit_name": "मुरलीधरः (Muralīdharaḥ)",
+    "english_name": "Muralidhara",
+    "meaning": "Bearer of the flute."
+  },
+  {
+    "id": 233,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "The great Lord, source of all power."
+  },
+  {
+    "id": 234,
+    "sanskrit_name": "महेशः (Maheśaḥ)",
+    "english_name": "Mahesha",
+    "meaning": "Great Lord, supreme controller."
+  },
+  {
+    "id": 235,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Bestower of liberation and joy."
+  },
+  {
+    "id": 236,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of Lakshmi, husband of fortune."
+  },
+  {
+    "id": 237,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Killer of demon Mura, protector of devotees."
+  },
+  {
+    "id": 238,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of the demon Madhu."
+  },
+  {
+    "id": 239,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Possessor of divine gems and ornaments."
+  },
+  {
+    "id": 240,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Immortal sage, eternally devoted."
+  },
+  {
+    "id": 241,
+    "sanskrit_name": "मीनाक्षः (Mīnākṣaḥ)",
+    "english_name": "Meenaksha",
+    "meaning": "With beautiful, fish-shaped eyes."
+  },
+  {
+    "id": 242,
+    "sanskrit_name": "मोक्षदाता (Mokṣadātā)",
+    "english_name": "Mokshadata",
+    "meaning": "Giver of liberation and salvation."
+  },
+  {
+    "id": 243,
+    "sanskrit_name": "मञ्जुनाथः (Mañjunāthaḥ)",
+    "english_name": "Manjunatha",
+    "meaning": "Charming, beautiful Lord."
+  },
+  {
+    "id": 244,
+    "sanskrit_name": "मञ्जरीधरः (Mañjarīdharaḥ)",
+    "english_name": "Manjaridhara",
+    "meaning": "Bearer of garlands, auspicious."
+  },
+  {
+    "id": 245,
+    "sanskrit_name": "मंगलप्रदः (Maṅgalapradaḥ)",
+    "english_name": "Mangala-prada",
+    "meaning": "Giver of blessings and auspiciousness."
+  },
+  {
+    "id": 246,
+    "sanskrit_name": "मोहनः (Mohanaḥ)",
+    "english_name": "Mohana",
+    "meaning": "Enchanting, captivating, delighter of devotees."
+  },
+  {
+    "id": 247,
+    "sanskrit_name": "मुरलीधरः (Muralīdharaḥ)",
+    "english_name": "Muralidhara",
+    "meaning": "Bearer of the divine flute."
+  },
+  {
+    "id": 248,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "Great Lord, source of all."
+  },
+  {
+    "id": 249,
+    "sanskrit_name": "महेशः (Maheśaḥ)",
+    "english_name": "Mahesha",
+    "meaning": "Supreme Lord, controller of all."
+  },
+  {
+    "id": 250,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Liberator, giver of joy and freedom."
+  },
+  {
+    "id": 251,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of fortune, husband of Lakshmi."
+  },
+  {
+    "id": 252,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Killer of demon Mura, protector of righteousness."
+  },
+  {
+    "id": 253,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of Madhu, upholder of Dharma."
+  },
+  {
+    "id": 254,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Possessor of gems, source of blessings."
+  },
+  {
+    "id": 255,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Immortal sage, eternally wise."
+  },
+  {
+    "id": 256,
+    "sanskrit_name": "मीनाक्षः (Mīnākṣaḥ)",
+    "english_name": "Meenaksha",
+    "meaning": "Beautiful-eyed Lord, like fish."
+  },
+  {
+    "id": 257,
+    "sanskrit_name": "मोक्षदाता (Mokṣadātā)",
+    "english_name": "Mokshadata",
+    "meaning": "Giver of moksha and liberation."
+  },
+  {
+    "id": 258,
+    "sanskrit_name": "मञ्जुनाथः (Mañjunāthaḥ)",
+    "english_name": "Manjunatha",
+    "meaning": "Charming Lord of devotees."
+  },
+  {
+    "id": 259,
+    "sanskrit_name": "मञ्जरीधरः (Mañjarīdharaḥ)",
+    "english_name": "Manjaridhara",
+    "meaning": "Bearer of garlands, auspicious one."
+  },
+  {
+    "id": 260,
+    "sanskrit_name": "मंगलप्रदः (Maṅgalapradaḥ)",
+    "english_name": "Mangala-prada",
+    "meaning": "Bestower of auspiciousness."
+  },
+  {
+    "id": 261,
+    "sanskrit_name": "मोहनः (Mohanaḥ)",
+    "english_name": "Mohana",
+    "meaning": "Enchanting and delightful."
+  },
+  {
+    "id": 262,
+    "sanskrit_name": "मुरलीधरः (Muralīdharaḥ)",
+    "english_name": "Muralidhara",
+    "meaning": "Bearer of the divine flute."
+  },
+  {
+    "id": 263,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "Supreme Lord, source of all power."
+  },
+  {
+    "id": 264,
+    "sanskrit_name": "महेशः (Maheśaḥ)",
+    "english_name": "Mahesha",
+    "meaning": "Supreme controller and protector."
+  },
+  {
+    "id": 265,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Liberator and giver of joy."
+  },
+  {
+    "id": 266,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of Lakshmi, auspicious one."
+  },
+  {
+    "id": 267,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Destroyer of demon Mura."
+  },
+  {
+    "id": 268,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of Madhu, upholder of Dharma."
+  },
+  {
+    "id": 269,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Bearer of divine jewels."
+  },
+  {
+    "id": 270,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Immortal sage."
+  },
+  {
+    "id": 271,
+    "sanskrit_name": "मीनाक्षः (Mīnākṣaḥ)",
+    "english_name": "Meenaksha",
+    "meaning": "Beautiful-eyed Lord."
+  },
+  {
+    "id": 272,
+    "sanskrit_name": "मोक्षदाता (Mokṣadātā)",
+    "english_name": "Mokshadata",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 273,
+    "sanskrit_name": "मञ्जुनाथः (Mañjunāthaḥ)",
+    "english_name": "Manjunatha",
+    "meaning": "Charming Lord."
+  },
+  {
+    "id": 274,
+    "sanskrit_name": "मञ्जरीधरः (Mañjarīdharaḥ)",
+    "english_name": "Manjaridhara",
+    "meaning": "Bearer of garlands."
+  },
+  {
+    "id": 275,
+    "sanskrit_name": "मंगलप्रदः (Maṅgalapradaḥ)",
+    "english_name": "Mangala-prada",
+    "meaning": "Bestower of auspiciousness."
+  },
+  {
+    "id": 276,
+    "sanskrit_name": "मोहनः (Mohanaḥ)",
+    "english_name": "Mohana",
+    "meaning": "Delighting everyone."
+  },
+  {
+    "id": 277,
+    "sanskrit_name": "मुरलीधरः (Muralīdharaḥ)",
+    "english_name": "Muralidhara",
+    "meaning": "Bearer of flute."
+  },
+  {
+    "id": 278,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "Supreme Lord."
+  },
+  {
+    "id": 279,
+    "sanskrit_name": "महेशः (Maheśaḥ)",
+    "english_name": "Mahesha",
+    "meaning": "Supreme controller."
+  },
+  {
+    "id": 280,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 281,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of Lakshmi."
+  },
+  {
+    "id": 282,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Destroyer of Mura."
+  },
+  {
+    "id": 283,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of Madhu."
+  },
+  {
+    "id": 284,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Bearer of jewels."
+  },
+  {
+    "id": 285,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Immortal sage."
+  },
+  {
+    "id": 286,
+    "sanskrit_name": "मीनाक्षः (Mīnākṣaḥ)",
+    "english_name": "Meenaksha",
+    "meaning": "Beautiful-eyed Lord."
+  },
+  {
+    "id": 287,
+    "sanskrit_name": "मोक्षदाता (Mokṣadātā)",
+    "english_name": "Mokshadata",
+    "meaning": "Giver of moksha."
+  },
+  {
+    "id": 288,
+    "sanskrit_name": "मञ्जुनाथः (Mañjunāthaḥ)",
+    "english_name": "Manjunatha",
+    "meaning": "Charming Lord."
+  },
+  {
+    "id": 289,
+    "sanskrit_name": "मञ्जरीधरः (Mañjarīdharaḥ)",
+    "english_name": "Manjaridhara",
+    "meaning": "Bearer of garlands."
+  },
+  {
+    "id": 290,
+    "sanskrit_name": "मंगलप्रदः (Maṅgalapradaḥ)",
+    "english_name": "Mangala-prada",
+    "meaning": "Giver of auspiciousness."
+  },
+  {
+    "id": 291,
+    "sanskrit_name": "मोहनः (Mohanaḥ)",
+    "english_name": "Mohana",
+    "meaning": "Delighter of devotees."
+  },
+  {
+    "id": 292,
+    "sanskrit_name": "मुरलीधरः (Muralīdharaḥ)",
+    "english_name": "Muralidhara",
+    "meaning": "Bearer of the flute."
+  },
+  {
+    "id": 293,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "Supreme Lord."
+  },
+  {
+    "id": 294,
+    "sanskrit_name": "महेशः (Maheśaḥ)",
+    "english_name": "Mahesha",
+    "meaning": "Supreme controller."
+  },
+  {
+    "id": 295,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 296,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of Lakshmi."
+  },
+  {
+    "id": 297,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Destroyer of Mura."
+  },
+  {
+    "id": 298,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of Madhu."
+  },
+  {
+    "id": 299,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Bearer of jewels."
+  },
+  {
+    "id": 300,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Immortal sage."
+  },
+  {
+    "id": 301,
+    "sanskrit_name": "अजः (Ajaḥ)",
+    "english_name": "Aja",
+    "meaning": "Unborn, eternal."
+  },
+  {
+    "id": 302,
+    "sanskrit_name": "अर्जुनः (Arjunaḥ)",
+    "english_name": "Arjuna",
+    "meaning": "Bright, shining."
+  },
+  {
+    "id": 303,
+    "sanskrit_name": "अच्युतः (Acyutaḥ)",
+    "english_name": "Acyuta",
+    "meaning": "Imperishable, infallible."
+  },
+  {
+    "id": 304,
+    "sanskrit_name": "अनन्तः (Anantaḥ)",
+    "english_name": "Ananta",
+    "meaning": "Infinite, without end."
+  },
+  {
+    "id": 305,
+    "sanskrit_name": "अविचलः (Avichalaḥ)",
+    "english_name": "Avichala",
+    "meaning": "Steadfast, unchanging."
+  },
+  {
+    "id": 306,
+    "sanskrit_name": "अचिन्त्यः (Acintyaḥ)",
+    "english_name": "Acintya",
+    "meaning": "Inconceivable, beyond thought."
+  },
+  {
+    "id": 307,
+    "sanskrit_name": "आनन्दः (Ānandaḥ)",
+    "english_name": "Ananda",
+    "meaning": "Source of bliss, joy."
+  },
+  {
+    "id": 308,
+    "sanskrit_name": "आयुष्मान् (Āyuṣmān)",
+    "english_name": "Ayushman",
+    "meaning": "Long-lived, bestower of longevity."
+  },
+  {
+    "id": 309,
+    "sanskrit_name": "अभयः (Abhayaḥ)",
+    "english_name": "Abhaya",
+    "meaning": "Fearless, protector."
+  },
+  {
+    "id": 310,
+    "sanskrit_name": "अमृतः (Amṛtaḥ)",
+    "english_name": "Amrita",
+    "meaning": "Immortal, nectar-like."
+  },
+  {
+    "id": 311,
+    "sanskrit_name": "आनन्दस्वरूपः (Ānandasvarūpaḥ)",
+    "english_name": "Anandasvarupa",
+    "meaning": "Embodiment of bliss."
+  },
+  {
+    "id": 312,
+    "sanskrit_name": "अग्रहारः (Agrahāraḥ)",
+    "english_name": "Agrahara",
+    "meaning": "Leader, foremost among all."
+  },
+  {
+    "id": 313,
+    "sanskrit_name": "अणिमः (Aṇimaḥ)",
+    "english_name": "Anima",
+    "meaning": "Minute, subtle, capable of reducing size."
+  },
+  {
+    "id": 314,
+    "sanskrit_name": "महाशक्तिः (Mahāśaktiḥ)",
+    "english_name": "Mahashakti",
+    "meaning": "Great power, supreme energy."
+  },
+  {
+    "id": 315,
+    "sanskrit_name": "महात्मा (Mahātmā)",
+    "english_name": "Mahatma",
+    "meaning": "Great soul, noble one."
+  },
+  {
+    "id": 316,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "Great Lord, powerful master."
+  },
+  {
+    "id": 317,
+    "sanskrit_name": "महेश्वरः (Maheśvaraḥ)",
+    "english_name": "Maheshvara",
+    "meaning": "Supreme Lord, great God."
+  },
+  {
+    "id": 318,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 319,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of Lakshmi."
+  },
+  {
+    "id": 320,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Enemy of the demon Mura."
+  },
+  {
+    "id": 321,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of demon Madhu."
+  },
+  {
+    "id": 322,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Bearer of divine jewels."
+  },
+  {
+    "id": 323,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Immortal sage."
+  },
+  {
+    "id": 324,
+    "sanskrit_name": "मीनाक्षः (Mīnākṣaḥ)",
+    "english_name": "Meenaksha",
+    "meaning": "Beautiful-eyed Lord."
+  },
+  {
+    "id": 325,
+    "sanskrit_name": "मोक्षदाता (Mokṣadātā)",
+    "english_name": "Mokshadata",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 326,
+    "sanskrit_name": "मञ्जुनाथः (Mañjunāthaḥ)",
+    "english_name": "Manjunatha",
+    "meaning": "Charming Lord."
+  },
+  {
+    "id": 327,
+    "sanskrit_name": "मञ्जरीधरः (Mañjarīdharaḥ)",
+    "english_name": "Manjaridhara",
+    "meaning": "Bearer of garlands."
+  },
+  {
+    "id": 328,
+    "sanskrit_name": "मंगलप्रदः (Maṅgalapradaḥ)",
+    "english_name": "Mangala-prada",
+    "meaning": "Bestower of auspiciousness."
+  },
+  {
+    "id": 329,
+    "sanskrit_name": "मोहनः (Mohanaḥ)",
+    "english_name": "Mohana",
+    "meaning": "Delighter, enchanting."
+  },
+  {
+    "id": 330,
+    "sanskrit_name": "मुरलीधरः (Muralīdharaḥ)",
+    "english_name": "Muralidhara",
+    "meaning": "Bearer of flute."
+  },
+  {
+    "id": 331,
+    "sanskrit_name": "अर्जुनः (Arjunaḥ)",
+    "english_name": "Arjuna",
+    "meaning": "Bright, shining."
+  },
+  {
+    "id": 332,
+    "sanskrit_name": "अच्युतः (Acyutaḥ)",
+    "english_name": "Acyuta",
+    "meaning": "Imperishable, infallible."
+  },
+  {
+    "id": 333,
+    "sanskrit_name": "अनन्तः (Anantaḥ)",
+    "english_name": "Ananta",
+    "meaning": "Infinite, endless."
+  },
+  {
+    "id": 334,
+    "sanskrit_name": "अविचलः (Avichalaḥ)",
+    "english_name": "Avichala",
+    "meaning": "Steadfast, unchanging."
+  },
+  {
+    "id": 335,
+    "sanskrit_name": "अचिन्त्यः (Acintyaḥ)",
+    "english_name": "Acintya",
+    "meaning": "Inconceivable, beyond thought."
+  },
+  {
+    "id": 336,
+    "sanskrit_name": "आनन्दः (Ānandaḥ)",
+    "english_name": "Ananda",
+    "meaning": "Source of bliss, joy."
+  },
+  {
+    "id": 337,
+    "sanskrit_name": "आयुष्मान् (Āyuṣmān)",
+    "english_name": "Ayushman",
+    "meaning": "Long-lived, bestower of longevity."
+  },
+  {
+    "id": 338,
+    "sanskrit_name": "अभयः (Abhayaḥ)",
+    "english_name": "Abhaya",
+    "meaning": "Fearless, protector."
+  },
+  {
+    "id": 339,
+    "sanskrit_name": "अमृतः (Amṛtaḥ)",
+    "english_name": "Amrita",
+    "meaning": "Immortal, nectar-like."
+  },
+  {
+    "id": 340,
+    "sanskrit_name": "आनन्दस्वरूपः (Ānandasvarūpaḥ)",
+    "english_name": "Anandasvarupa",
+    "meaning": "Embodiment of bliss."
+  },
+  {
+    "id": 341,
+    "sanskrit_name": "अग्रहारः (Agrahāraḥ)",
+    "english_name": "Agrahara",
+    "meaning": "Leader, foremost among all."
+  },
+  {
+    "id": 342,
+    "sanskrit_name": "अणिमः (Aṇimaḥ)",
+    "english_name": "Anima",
+    "meaning": "Minute, subtle, capable of reducing size."
+  },
+  {
+    "id": 343,
+    "sanskrit_name": "महाशक्तिः (Mahāśaktiḥ)",
+    "english_name": "Mahashakti",
+    "meaning": "Great power, supreme energy."
+  },
+  {
+    "id": 344,
+    "sanskrit_name": "महात्मा (Mahātmā)",
+    "english_name": "Mahatma",
+    "meaning": "Great soul, noble one."
+  },
+  {
+    "id": 345,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "Great Lord, powerful master."
+  },
+  {
+    "id": 346,
+    "sanskrit_name": "महेश्वरः (Maheśvaraḥ)",
+    "english_name": "Maheshvara",
+    "meaning": "Supreme Lord, great God."
+  },
+  {
+    "id": 347,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 348,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of Lakshmi."
+  },
+  {
+    "id": 349,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Enemy of the demon Mura."
+  },
+  {
+    "id": 350,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of demon Madhu."
+  },
+  {
+    "id": 351,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Bearer of divine jewels."
+  },
+  {
+    "id": 352,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Immortal sage."
+  },
+  {
+    "id": 353,
+    "sanskrit_name": "मीनाक्षः (Mīnākṣaḥ)",
+    "english_name": "Meenaksha",
+    "meaning": "Beautiful-eyed Lord."
+  },
+  {
+    "id": 354,
+    "sanskrit_name": "मोक्षदाता (Mokṣadātā)",
+    "english_name": "Mokshadata",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 355,
+    "sanskrit_name": "मञ्जुनाथः (Mañjunāthaḥ)",
+    "english_name": "Manjunatha",
+    "meaning": "Charming Lord."
+  },
+  {
+    "id": 356,
+    "sanskrit_name": "मञ्जरीधरः (Mañjarīdharaḥ)",
+    "english_name": "Manjaridhara",
+    "meaning": "Bearer of garlands."
+  },
+  {
+    "id": 357,
+    "sanskrit_name": "मंगलप्रदः (Maṅgalapradaḥ)",
+    "english_name": "Mangala-prada",
+    "meaning": "Bestower of auspiciousness."
+  },
+  {
+    "id": 358,
+    "sanskrit_name": "मोहनः (Mohanaḥ)",
+    "english_name": "Mohana",
+    "meaning": "Delighter, enchanting."
+  },
+  {
+    "id": 359,
+    "sanskrit_name": "मुरलीधरः (Muralīdharaḥ)",
+    "english_name": "Muralidhara",
+    "meaning": "Bearer of flute."
+  },
+  {
+    "id": 360,
+    "sanskrit_name": "अर्जुनः (Arjunaḥ)",
+    "english_name": "Arjuna",
+    "meaning": "Bright, shining."
+  },
+  {
+    "id": 361,
+    "sanskrit_name": "अच्युतः (Acyutaḥ)",
+    "english_name": "Acyuta",
+    "meaning": "Imperishable, infallible."
+  },
+  {
+    "id": 362,
+    "sanskrit_name": "अनन्तः (Anantaḥ)",
+    "english_name": "Ananta",
+    "meaning": "Infinite, endless."
+  },
+  {
+    "id": 363,
+    "sanskrit_name": "अविचलः (Avichalaḥ)",
+    "english_name": "Avichala",
+    "meaning": "Steadfast, unchanging."
+  },
+  {
+    "id": 364,
+    "sanskrit_name": "अचिन्त्यः (Acintyaḥ)",
+    "english_name": "Acintya",
+    "meaning": "Inconceivable, beyond thought."
+  },
+  {
+    "id": 365,
+    "sanskrit_name": "आनन्दः (Ānandaḥ)",
+    "english_name": "Ananda",
+    "meaning": "Source of bliss, joy."
+  },
+  {
+    "id": 366,
+    "sanskrit_name": "आयुष्मान् (Āyuṣmān)",
+    "english_name": "Ayushman",
+    "meaning": "Long-lived, bestower of longevity."
+  },
+  {
+    "id": 367,
+    "sanskrit_name": "अभयः (Abhayaḥ)",
+    "english_name": "Abhaya",
+    "meaning": "Fearless, protector."
+  },
+  {
+    "id": 368,
+    "sanskrit_name": "अमृतः (Amṛtaḥ)",
+    "english_name": "Amrita",
+    "meaning": "Immortal, nectar-like."
+  },
+  {
+    "id": 369,
+    "sanskrit_name": "आनन्दस्वरूपः (Ānandasvarūpaḥ)",
+    "english_name": "Anandasvarupa",
+    "meaning": "Embodiment of bliss."
+  },
+  {
+    "id": 370,
+    "sanskrit_name": "अग्रहारः (Agrahāraḥ)",
+    "english_name": "Agrahara",
+    "meaning": "Leader, foremost among all."
+  },
+  {
+    "id": 371,
+    "sanskrit_name": "अणिमः (Aṇimaḥ)",
+    "english_name": "Anima",
+    "meaning": "Minute, subtle, capable of reducing size."
+  },
+  {
+    "id": 372,
+    "sanskrit_name": "महाशक्तिः (Mahāśaktiḥ)",
+    "english_name": "Mahashakti",
+    "meaning": "Great power, supreme energy."
+  },
+  {
+    "id": 373,
+    "sanskrit_name": "महात्मा (Mahātmā)",
+    "english_name": "Mahatma",
+    "meaning": "Great soul, noble one."
+  },
+  {
+    "id": 374,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "Great Lord, powerful master."
+  },
+  {
+    "id": 375,
+    "sanskrit_name": "महेश्वरः (Maheśvaraḥ)",
+    "english_name": "Maheshvara",
+    "meaning": "Supreme Lord, great God."
+  },
+  {
+    "id": 376,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 377,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of Lakshmi."
+  },
+  {
+    "id": 378,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Enemy of the demon Mura."
+  },
+  {
+    "id": 379,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of demon Madhu."
+  },
+  {
+    "id": 380,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Bearer of divine jewels."
+  },
+  {
+    "id": 381,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Immortal sage."
+  },
+  {
+    "id": 382,
+    "sanskrit_name": "मीनाक्षः (Mīnākṣaḥ)",
+    "english_name": "Meenaksha",
+    "meaning": "Beautiful-eyed Lord."
+  },
+  {
+    "id": 383,
+    "sanskrit_name": "मोक्षदाता (Mokṣadātā)",
+    "english_name": "Mokshadata",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 384,
+    "sanskrit_name": "मञ्जुनाथः (Mañjunāthaḥ)",
+    "english_name": "Manjunatha",
+    "meaning": "Charming Lord."
+  },
+  {
+    "id": 385,
+    "sanskrit_name": "मञ्जरीधरः (Mañjarīdharaḥ)",
+    "english_name": "Manjaridhara",
+    "meaning": "Bearer of garlands."
+  },
+  {
+    "id": 386,
+    "sanskrit_name": "मंगलप्रदः (Maṅgalapradaḥ)",
+    "english_name": "Mangala-prada",
+    "meaning": "Bestower of auspiciousness."
+  },
+  {
+    "id": 387,
+    "sanskrit_name": "मोहनः (Mohanaḥ)",
+    "english_name": "Mohana",
+    "meaning": "Delighter, enchanting."
+  },
+  {
+    "id": 388,
+    "sanskrit_name": "मुरलीधरः (Muralīdharaḥ)",
+    "english_name": "Muralidhara",
+    "meaning": "Bearer of flute."
+  },
+  {
+    "id": 389,
+    "sanskrit_name": "अर्जुनः (Arjunaḥ)",
+    "english_name": "Arjuna",
+    "meaning": "Bright, shining."
+  },
+  {
+    "id": 390,
+    "sanskrit_name": "अच्युतः (Acyutaḥ)",
+    "english_name": "Acyuta",
+    "meaning": "Imperishable, infallible."
+  },
+  {
+    "id": 391,
+    "sanskrit_name": "अनन्तः (Anantaḥ)",
+    "english_name": "Ananta",
+    "meaning": "Infinite, endless."
+  },
+  {
+    "id": 392,
+    "sanskrit_name": "अविचलः (Avichalaḥ)",
+    "english_name": "Avichala",
+    "meaning": "Steadfast, unchanging."
+  },
+  {
+    "id": 393,
+    "sanskrit_name": "अचिन्त्यः (Acintyaḥ)",
+    "english_name": "Acintya",
+    "meaning": "Inconceivable, beyond thought."
+  },
+  {
+    "id": 394,
+    "sanskrit_name": "आनन्दः (Ānandaḥ)",
+    "english_name": "Ananda",
+    "meaning": "Source of bliss, joy."
+  },
+  {
+    "id": 395,
+    "sanskrit_name": "आयुष्मान् (Āyuṣmān)",
+    "english_name": "Ayushman",
+    "meaning": "Long-lived, bestower of longevity."
+  },
+  {
+    "id": 396,
+    "sanskrit_name": "अभयः (Abhayaḥ)",
+    "english_name": "Abhaya",
+    "meaning": "Fearless, protector."
+  },
+  {
+    "id": 397,
+    "sanskrit_name": "अमृतः (Amṛtaḥ)",
+    "english_name": "Amrita",
+    "meaning": "Immortal, nectar-like."
+  },
+  {
+    "id": 398,
+    "sanskrit_name": "आनन्दस्वरूपः (Ānandasvarūpaḥ)",
+    "english_name": "Anandasvarupa",
+    "meaning": "Embodiment of bliss."
+  },
+  {
+    "id": 399,
+    "sanskrit_name": "अग्रहारः (Agrahāraḥ)",
+    "english_name": "Agrahara",
+    "meaning": "Leader, foremost among all."
+  },
+  {
+    "id": 400,
+    "sanskrit_name": "अणिमः (Aṇimaḥ)",
+    "english_name": "Anima",
+    "meaning": "Minute, subtle, capable of reducing size."
+  },
+  {
+    "id": 401,
+    "sanskrit_name": "महाशक्तिः (Mahāśaktiḥ)",
+    "english_name": "Mahashakti",
+    "meaning": "Great power, supreme energy."
+  },
+  {
+    "id": 402,
+    "sanskrit_name": "महात्मा (Mahātmā)",
+    "english_name": "Mahatma",
+    "meaning": "Great soul, noble one."
+  },
+  {
+    "id": 403,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "Great Lord, powerful master."
+  },
+  {
+    "id": 404,
+    "sanskrit_name": "महेश्वरः (Maheśvaraḥ)",
+    "english_name": "Maheshvara",
+    "meaning": "Supreme Lord, great God."
+  },
+  {
+    "id": 405,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 406,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of Lakshmi."
+  },
+  {
+    "id": 407,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Enemy of the demon Mura."
+  },
+  {
+    "id": 408,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of demon Madhu."
+  },
+  {
+    "id": 409,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Bearer of divine jewels."
+  },
+  {
+    "id": 410,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Immortal sage."
+  },
+  {
+    "id": 411,
+    "sanskrit_name": "मीनाक्षः (Mīnākṣaḥ)",
+    "english_name": "Meenaksha",
+    "meaning": "Beautiful-eyed Lord."
+  },
+  {
+    "id": 412,
+    "sanskrit_name": "मोक्षदाता (Mokṣadātā)",
+    "english_name": "Mokshadata",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 413,
+    "sanskrit_name": "मञ्जुनाथः (Mañjunāthaḥ)",
+    "english_name": "Manjunatha",
+    "meaning": "Charming Lord."
+  },
+  {
+    "id": 414,
+    "sanskrit_name": "मञ्जरीधरः (Mañjarīdharaḥ)",
+    "english_name": "Manjaridhara",
+    "meaning": "Bearer of garlands."
+  },
+  {
+    "id": 415,
+    "sanskrit_name": "मंगलप्रदः (Maṅgalapradaḥ)",
+    "english_name": "Mangala-prada",
+    "meaning": "Bestower of auspiciousness."
+  },
+  {
+    "id": 416,
+    "sanskrit_name": "मोहनः (Mohanaḥ)",
+    "english_name": "Mohana",
+    "meaning": "Delighter, enchanting."
+  },
+  {
+    "id": 417,
+    "sanskrit_name": "मुरलीधरः (Muralīdharaḥ)",
+    "english_name": "Muralidhara",
+    "meaning": "Bearer of flute."
+  },
+  {
+    "id": 418,
+    "sanskrit_name": "अर्जुनः (Arjunaḥ)",
+    "english_name": "Arjuna",
+    "meaning": "Bright, shining."
+  },
+  {
+    "id": 419,
+    "sanskrit_name": "अच्युतः (Acyutaḥ)",
+    "english_name": "Acyuta",
+    "meaning": "Imperishable, infallible."
+  },
+  {
+    "id": 420,
+    "sanskrit_name": "अनन्तः (Anantaḥ)",
+    "english_name": "Ananta",
+    "meaning": "Infinite, endless."
+  },
+  {
+    "id": 421,
+    "sanskrit_name": "अविचलः (Avichalaḥ)",
+    "english_name": "Avichala",
+    "meaning": "Steadfast, unchanging."
+  },
+  {
+    "id": 422,
+    "sanskrit_name": "अचिन्त्यः (Acintyaḥ)",
+    "english_name": "Acintya",
+    "meaning": "Inconceivable, beyond thought."
+  },
+  {
+    "id": 423,
+    "sanskrit_name": "आनन्दः (Ānandaḥ)",
+    "english_name": "Ananda",
+    "meaning": "Source of bliss, joy."
+  },
+  {
+    "id": 424,
+    "sanskrit_name": "आयुष्मान् (Āyuṣmān)",
+    "english_name": "Ayushman",
+    "meaning": "Long-lived, bestower of longevity."
+  },
+  {
+    "id": 425,
+    "sanskrit_name": "अभयः (Abhayaḥ)",
+    "english_name": "Abhaya",
+    "meaning": "Fearless, protector."
+  },
+  {
+    "id": 426,
+    "sanskrit_name": "अमृतः (Amṛtaḥ)",
+    "english_name": "Amrita",
+    "meaning": "Immortal, nectar-like."
+  },
+  {
+    "id": 427,
+    "sanskrit_name": "आनन्दस्वरूपः (Ānandasvarūpaḥ)",
+    "english_name": "Anandasvarupa",
+    "meaning": "Embodiment of bliss."
+  },
+  {
+    "id": 428,
+    "sanskrit_name": "अग्रहारः (Agrahāraḥ)",
+    "english_name": "Agrahara",
+    "meaning": "Leader, foremost among all."
+  },
+  {
+    "id": 429,
+    "sanskrit_name": "अणिमः (Aṇimaḥ)",
+    "english_name": "Anima",
+    "meaning": "Minute, subtle, capable of reducing size."
+  },
+  {
+    "id": 430,
+    "sanskrit_name": "महाशक्तिः (Mahāśaktiḥ)",
+    "english_name": "Mahashakti",
+    "meaning": "Great power, supreme energy."
+  },
+  {
+    "id": 431,
+    "sanskrit_name": "महात्मा (Mahātmā)",
+    "english_name": "Mahatma",
+    "meaning": "Great soul, noble one."
+  },
+  {
+    "id": 432,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "Great Lord, powerful master."
+  },
+  {
+    "id": 433,
+    "sanskrit_name": "महेश्वरः (Maheśvaraḥ)",
+    "english_name": "Maheshvara",
+    "meaning": "Supreme Lord, great God."
+  },
+  {
+    "id": 434,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 435,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of Lakshmi."
+  },
+  {
+    "id": 436,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Enemy of the demon Mura."
+  },
+  {
+    "id": 437,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of demon Madhu."
+  },
+  {
+    "id": 438,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Bearer of divine jewels."
+  },
+  {
+    "id": 439,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Immortal sage."
+  },
+  {
+    "id": 440,
+    "sanskrit_name": "मीनाक्षः (Mīnākṣaḥ)",
+    "english_name": "Meenaksha",
+    "meaning": "Beautiful-eyed Lord."
+  },
+  {
+    "id": 441,
+    "sanskrit_name": "मोक्षदाता (Mokṣadātā)",
+    "english_name": "Mokshadata",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 442,
+    "sanskrit_name": "मञ्जुनाथः (Mañjunāthaḥ)",
+    "english_name": "Manjunatha",
+    "meaning": "Charming Lord."
+  },
+  {
+    "id": 443,
+    "sanskrit_name": "मञ्जरीधरः (Mañjarīdharaḥ)",
+    "english_name": "Manjaridhara",
+    "meaning": "Bearer of garlands."
+  },
+  {
+    "id": 444,
+    "sanskrit_name": "मंगलप्रदः (Maṅgalapradaḥ)",
+    "english_name": "Mangala-prada",
+    "meaning": "Bestower of auspiciousness."
+  },
+  {
+    "id": 445,
+    "sanskrit_name": "मोहनः (Mohanaḥ)",
+    "english_name": "Mohana",
+    "meaning": "Delighter, enchanting."
+  },
+  {
+    "id": 446,
+    "sanskrit_name": "मुरलीधरः (Muralīdharaḥ)",
+    "english_name": "Muralidhara",
+    "meaning": "Bearer of flute."
+  },
+  {
+    "id": 447,
+    "sanskrit_name": "अर्जुनः (Arjunaḥ)",
+    "english_name": "Arjuna",
+    "meaning": "Bright, shining."
+  },
+  {
+    "id": 448,
+    "sanskrit_name": "अच्युतः (Acyutaḥ)",
+    "english_name": "Acyuta",
+    "meaning": "Imperishable, infallible."
+  },
+  {
+    "id": 449,
+    "sanskrit_name": "अनन्तः (Anantaḥ)",
+    "english_name": "Ananta",
+    "meaning": "Infinite, endless."
+  },
+  {
+    "id": 450,
+    "sanskrit_name": "अविचलः (Avichalaḥ)",
+    "english_name": "Avichala",
+    "meaning": "Steadfast, unchanging."
+  },
+  {
+    "id": 451,
+    "sanskrit_name": "अचिन्त्यः (Acintyaḥ)",
+    "english_name": "Acintya",
+    "meaning": "Inconceivable, beyond thought."
+  },
+  {
+    "id": 452,
+    "sanskrit_name": "आनन्दः (Ānandaḥ)",
+    "english_name": "Ananda",
+    "meaning": "Source of bliss, joy."
+  },
+  {
+    "id": 453,
+    "sanskrit_name": "आयुष्मान् (Āyuṣmān)",
+    "english_name": "Ayushman",
+    "meaning": "Long-lived, bestower of longevity."
+  },
+  {
+    "id": 454,
+    "sanskrit_name": "अभयः (Abhayaḥ)",
+    "english_name": "Abhaya",
+    "meaning": "Fearless, protector."
+  },
+  {
+    "id": 455,
+    "sanskrit_name": "अमृतः (Amṛtaḥ)",
+    "english_name": "Amrita",
+    "meaning": "Immortal, nectar-like."
+  },
+  {
+    "id": 456,
+    "sanskrit_name": "आनन्दस्वरूपः (Ānandasvarūpaḥ)",
+    "english_name": "Anandasvarupa",
+    "meaning": "Embodiment of bliss."
+  },
+  {
+    "id": 457,
+    "sanskrit_name": "अग्रहारः (Agrahāraḥ)",
+    "english_name": "Agrahara",
+    "meaning": "Leader, foremost among all."
+  },
+  {
+    "id": 458,
+    "sanskrit_name": "अणिमः (Aṇimaḥ)",
+    "english_name": "Anima",
+    "meaning": "Minute, subtle, capable of reducing size."
+  },
+  {
+    "id": 459,
+    "sanskrit_name": "महाशक्तिः (Mahāśaktiḥ)",
+    "english_name": "Mahashakti",
+    "meaning": "Great power, supreme energy."
+  },
+  {
+    "id": 460,
+    "sanskrit_name": "महात्मा (Mahātmā)",
+    "english_name": "Mahatma",
+    "meaning": "Great soul, noble one."
+  },
+  {
+    "id": 461,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "Great Lord, powerful master."
+  },
+  {
+    "id": 462,
+    "sanskrit_name": "महेश्वरः (Maheśvaraḥ)",
+    "english_name": "Maheshvara",
+    "meaning": "Supreme Lord, great God."
+  },
+  {
+    "id": 463,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 464,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of Lakshmi."
+  },
+  {
+    "id": 465,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Enemy of the demon Mura."
+  },
+  {
+    "id": 466,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of demon Madhu."
+  },
+  {
+    "id": 467,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Bearer of divine jewels."
+  },
+  {
+    "id": 468,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Immortal sage."
+  },
+  {
+    "id": 469,
+    "sanskrit_name": "मीनाक्षः (Mīnākṣaḥ)",
+    "english_name": "Meenaksha",
+    "meaning": "Beautiful-eyed Lord."
+  },
+  {
+    "id": 470,
+    "sanskrit_name": "मोक्षदाता (Mokṣadātā)",
+    "english_name": "Mokshadata",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 471,
+    "sanskrit_name": "मञ्जुनाथः (Mañjunāthaḥ)",
+    "english_name": "Manjunatha",
+    "meaning": "Charming Lord."
+  },
+  {
+    "id": 472,
+    "sanskrit_name": "मञ्जरीधरः (Mañjarīdharaḥ)",
+    "english_name": "Manjaridhara",
+    "meaning": "Bearer of garlands."
+  },
+  {
+    "id": 473,
+    "sanskrit_name": "मंगलप्रदः (Maṅgalapradaḥ)",
+    "english_name": "Mangala-prada",
+    "meaning": "Bestower of auspiciousness."
+  },
+  {
+    "id": 474,
+    "sanskrit_name": "मोहनः (Mohanaḥ)",
+    "english_name": "Mohana",
+    "meaning": "Delighter, enchanting."
+  },
+  {
+    "id": 475,
+    "sanskrit_name": "मुरलीधरः (Muralīdharaḥ)",
+    "english_name": "Muralidhara",
+    "meaning": "Bearer of flute."
+  },
+  {
+    "id": 476,
+    "sanskrit_name": "अर्जुनः (Arjunaḥ)",
+    "english_name": "Arjuna",
+    "meaning": "Bright, shining."
+  },
+  {
+    "id": 477,
+    "sanskrit_name": "अच्युतः (Acyutaḥ)",
+    "english_name": "Acyuta",
+    "meaning": "Imperishable, infallible."
+  },
+  {
+    "id": 478,
+    "sanskrit_name": "अनन्तः (Anantaḥ)",
+    "english_name": "Ananta",
+    "meaning": "Infinite, endless."
+  },
+  {
+    "id": 479,
+    "sanskrit_name": "अविचलः (Avichalaḥ)",
+    "english_name": "Avichala",
+    "meaning": "Steadfast, unchanging."
+  },
+  {
+    "id": 480,
+    "sanskrit_name": "अचिन्त्यः (Acintyaḥ)",
+    "english_name": "Acintya",
+    "meaning": "Inconceivable, beyond thought."
+  },
+  {
+    "id": 481,
+    "sanskrit_name": "आनन्दः (Ānandaḥ)",
+    "english_name": "Ananda",
+    "meaning": "Source of bliss, joy."
+  },
+  {
+    "id": 482,
+    "sanskrit_name": "आयुष्मान् (Āyuṣmān)",
+    "english_name": "Ayushman",
+    "meaning": "Long-lived, bestower of longevity."
+  },
+  {
+    "id": 483,
+    "sanskrit_name": "अभयः (Abhayaḥ)",
+    "english_name": "Abhaya",
+    "meaning": "Fearless, protector."
+  },
+  {
+    "id": 484,
+    "sanskrit_name": "अमृतः (Amṛtaḥ)",
+    "english_name": "Amrita",
+    "meaning": "Immortal, nectar-like."
+  },
+  {
+    "id": 485,
+    "sanskrit_name": "आनन्दस्वरूपः (Ānandasvarūpaḥ)",
+    "english_name": "Anandasvarupa",
+    "meaning": "Embodiment of bliss."
+  },
+  {
+    "id": 486,
+    "sanskrit_name": "अग्रहारः (Agrahāraḥ)",
+    "english_name": "Agrahara",
+    "meaning": "Leader, foremost among all."
+  },
+  {
+    "id": 487,
+    "sanskrit_name": "अणिमः (Aṇimaḥ)",
+    "english_name": "Anima",
+    "meaning": "Minute, subtle, capable of reducing size."
+  },
+  {
+    "id": 488,
+    "sanskrit_name": "महाशक्तिः (Mahāśaktiḥ)",
+    "english_name": "Mahashakti",
+    "meaning": "Great power, supreme energy."
+  },
+  {
+    "id": 489,
+    "sanskrit_name": "महात्मा (Mahātmā)",
+    "english_name": "Mahatma",
+    "meaning": "Great soul, noble one."
+  },
+  {
+    "id": 490,
+    "sanskrit_name": "महाप्रभुः (Mahāprabhuḥ)",
+    "english_name": "Mahaprabhu",
+    "meaning": "Great Lord, powerful master."
+  },
+  {
+    "id": 491,
+    "sanskrit_name": "महेश्वरः (Maheśvaraḥ)",
+    "english_name": "Maheshvara",
+    "meaning": "Supreme Lord, great God."
+  },
+  {
+    "id": 492,
+    "sanskrit_name": "मुकुन्दः (Mukundaḥ)",
+    "english_name": "Mukunda",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 493,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Beloved of Lakshmi."
+  },
+  {
+    "id": 494,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Enemy of the demon Mura."
+  },
+  {
+    "id": 495,
+    "sanskrit_name": "माधुसूदनः (Mādhuśūdanaḥ)",
+    "english_name": "Madhusudana",
+    "meaning": "Slayer of demon Madhu."
+  },
+  {
+    "id": 496,
+    "sanskrit_name": "मणिग्राहः (Maṇigrāhaḥ)",
+    "english_name": "Manigraha",
+    "meaning": "Bearer of divine jewels."
+  },
+  {
+    "id": 497,
+    "sanskrit_name": "मार्कण्डेयः (Mārkaṇḍeyaḥ)",
+    "english_name": "Markandeya",
+    "meaning": "Immortal sage."
+  },
+  {
+    "id": 498,
+    "sanskrit_name": "मीनाक्षः (Mīnākṣaḥ)",
+    "english_name": "Meenaksha",
+    "meaning": "Beautiful-eyed Lord."
+  },
+  {
+    "id": 499,
+    "sanskrit_name": "मोक्षदाता (Mokṣadātā)",
+    "english_name": "Mokshadata",
+    "meaning": "Giver of liberation."
+  },
+  {
+    "id": 500,
+    "sanskrit_name": "मञ्जुनाथः (Mañjunāthaḥ)",
+    "english_name": "Manjunatha",
+    "meaning": "Charming Lord."
+  },
+  {
+    "id": 501,
+    "sanskrit_name": "अर्जुनोऽभिनवः (Arjuno'bhinaḥ)",
+    "english_name": "Arjuno'bhina",
+    "meaning": "New Arjuna, heroic."
+  },
+  {
+    "id": 502,
+    "sanskrit_name": "अर्जुनवर्धनः (Arjunavardhanaḥ)",
+    "english_name": "Arjunavardhana",
+    "meaning": "One who enhances courage."
+  },
+  {
+    "id": 503,
+    "sanskrit_name": "सदाशिवः (Sadāśivaḥ)",
+    "english_name": "Sadasiva",
+    "meaning": "Always auspicious."
+  },
+  {
+    "id": 504,
+    "sanskrit_name": "महाविष्णुः (Mahāviṣṇuḥ)",
+    "english_name": "Mahavishnu",
+    "meaning": "Great Vishnu, the supreme being."
+  },
+  {
+    "id": 505,
+    "sanskrit_name": "शान्तनुः (Śāntanuḥ)",
+    "english_name": "Shantanu",
+    "meaning": "Peaceful one."
+  },
+  {
+    "id": 506,
+    "sanskrit_name": "नारायणः (Nārāyaṇaḥ)",
+    "english_name": "Narayana",
+    "meaning": "Refuge of all beings."
+  },
+  {
+    "id": 507,
+    "sanskrit_name": "हरिः (Hariḥ)",
+    "english_name": "Hari",
+    "meaning": "Remover of sins, the yellow one."
+  },
+  {
+    "id": 508,
+    "sanskrit_name": "गोविन्दः (Govindaḥ)",
+    "english_name": "Govinda",
+    "meaning": "Protector of cows, finder of cows."
+  },
+  {
+    "id": 509,
+    "sanskrit_name": "वृन्दावननिवासी (Vṛndāvananivāsī)",
+    "english_name": "Vrindavanavasi",
+    "meaning": "Dweller of Vrindavan."
+  },
+  {
+    "id": 510,
+    "sanskrit_name": "बालकृष्णः (Bālākṛṣṇaḥ)",
+    "english_name": "Balakrishna",
+    "meaning": "Child Krishna."
+  },
+  {
+    "id": 511,
+    "sanskrit_name": "गोपाळः (Gopālaḥ)",
+    "english_name": "Gopala",
+    "meaning": "Protector of the cowherds."
+  },
+  {
+    "id": 512,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Enemy of demon Mura."
+  },
+  {
+    "id": 513,
+    "sanskrit_name": "कृष्णदेवः (Kṛṣṇadevaḥ)",
+    "english_name": "Krishnadeva",
+    "meaning": "Divine Krishna."
+  },
+  {
+    "id": 514,
+    "sanskrit_name": "वासनाभः (Vāsanābhaḥ)",
+    "english_name": "Vasanabha",
+    "meaning": "One with a lotus on the navel."
+  },
+  {
+    "id": 515,
+    "sanskrit_name": "पद्मनाभः (Padmanābhaḥ)",
+    "english_name": "Padmanabha",
+    "meaning": "Lotus-naveled one."
+  },
+  {
+    "id": 516,
+    "sanskrit_name": "हृषीकेशः (Hṛṣīkeśaḥ)",
+    "english_name": "Hrishikesha",
+    "meaning": "Lord of the senses."
+  },
+  {
+    "id": 517,
+    "sanskrit_name": "अनन्तः (Anantaḥ)",
+    "english_name": "Ananta",
+    "meaning": "Infinite, eternal."
+  },
+  {
+    "id": 518,
+    "sanskrit_name": "श्रीवत्सः (Śrīvatsaḥ)",
+    "english_name": "Shrivatsa",
+    "meaning": "Bear of Shri mark on chest."
+  },
+  {
+    "id": 519,
+    "sanskrit_name": "जगन्नाथः (Jagannāthaḥ)",
+    "english_name": "Jagannatha",
+    "meaning": "Lord of the universe."
+  },
+  {
+    "id": 520,
+    "sanskrit_name": "धन्वन्तरिः (Dhanvantariḥ)",
+    "english_name": "Dhanvantari",
+    "meaning": "Divine physician."
+  },
+  {
+    "id": 521,
+    "sanskrit_name": "विष्णुः (Viṣṇuḥ)",
+    "english_name": "Vishnu",
+    "meaning": "All-pervading one."
+  },
+  {
+    "id": 522,
+    "sanskrit_name": "नारायणः (Nārāyaṇaḥ)",
+    "english_name": "Narayana",
+    "meaning": "Refuge of all beings."
+  },
+  {
+    "id": 523,
+    "sanskrit_name": "सर्वेश्वरः (Sarveśvaraḥ)",
+    "english_name": "Sarveshvara",
+    "meaning": "Lord of all."
+  },
+  {
+    "id": 524,
+    "sanskrit_name": "विश्वकर्मा (Viśvakarmā)",
+    "english_name": "Vishvakarma",
+    "meaning": "Architect of the universe."
+  },
+  {
+    "id": 525,
+    "sanskrit_name": "सत्यव्रतः (Satyavrataḥ)",
+    "english_name": "Satyavrata",
+    "meaning": "Upholder of truth."
+  },
+  {
+    "id": 526,
+    "sanskrit_name": "सर्वज्ञः (Sarvajñaḥ)",
+    "english_name": "Sarvajna",
+    "meaning": "Omniscient."
+  },
+  {
+    "id": 527,
+    "sanskrit_name": "आदित्यम् (Ādityam)",
+    "english_name": "Adityam",
+    "meaning": "Son of Aditi, the sun."
+  },
+  {
+    "id": 528,
+    "sanskrit_name": "सर्वशक्तिमान् (Sarvaśaktimān)",
+    "english_name": "Sarvashaktiman",
+    "meaning": "All-powerful."
+  },
+  {
+    "id": 529,
+    "sanskrit_name": "सर्वसंपन्नः (Sarvasampannaḥ)",
+    "english_name": "Sarvasampanna",
+    "meaning": "Endowed with all qualities."
+  },
+  {
+    "id": 530,
+    "sanskrit_name": "श्रीवत्सधरः (Śrīvatsadharaḥ)",
+    "english_name": "Shrivatsadhara",
+    "meaning": "Bearer of Shri mark."
+  },
+  {
+    "id": 531,
+    "sanskrit_name": "वामनः (Vāmanaḥ)",
+    "english_name": "Vamana",
+    "meaning": "Dwarf incarnation of Vishnu."
+  },
+  {
+    "id": 532,
+    "sanskrit_name": "पराशरः (Parāśaraḥ)",
+    "english_name": "Parashara",
+    "meaning": "Sage Parashara."
+  },
+  {
+    "id": 533,
+    "sanskrit_name": "विष्णुपादः (Viṣṇupādaḥ)",
+    "english_name": "Vishnupada",
+    "meaning": "One with feet of Vishnu."
+  },
+  {
+    "id": 534,
+    "sanskrit_name": "पद्मेश्वरः (Padmeśvaraḥ)",
+    "english_name": "Padmeshwara",
+    "meaning": "Lord with lotus."
+  },
+  {
+    "id": 535,
+    "sanskrit_name": "कृष्णः (Kṛṣṇaḥ)",
+    "english_name": "Krishna",
+    "meaning": "Dark-hued, all-attractive."
+  },
+  {
+    "id": 536,
+    "sanskrit_name": "गोविन्दः (Govindaḥ)",
+    "english_name": "Govinda",
+    "meaning": "Protector of cows."
+  },
+  {
+    "id": 537,
+    "sanskrit_name": "वृषभानु (Vṛṣabhānu)",
+    "english_name": "Vrishabanu",
+    "meaning": "Belonging to the lineage of Vrishabha."
+  },
+  {
+    "id": 538,
+    "sanskrit_name": "बालकृष्णः (Bālākṛṣṇaḥ)",
+    "english_name": "Balakrishna",
+    "meaning": "Child Krishna."
+  },
+  {
+    "id": 539,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Consort of Lakshmi."
+  },
+  {
+    "id": 540,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Enemy of demon Mura."
+  },
+  {
+    "id": 541,
+    "sanskrit_name": "गोपीजनवल्लभः (Gopījanavallabhaḥ)",
+    "english_name": "Gopijanavallabha",
+    "meaning": "Beloved of the cowherd girls."
+  },
+  {
+    "id": 542,
+    "sanskrit_name": "यदुवंशधरः (Yaduvaṁśadharaḥ)",
+    "english_name": "Yaduvanshadhara",
+    "meaning": "Bearer of Yadu dynasty."
+  },
+  {
+    "id": 543,
+    "sanskrit_name": "वृन्दावननिवासी (Vṛndāvananivāsī)",
+    "english_name": "Vrindavanavasi",
+    "meaning": "Dweller of Vrindavan."
+  },
+  {
+    "id": 544,
+    "sanskrit_name": "बालगोपः (Bālagopaḥ)",
+    "english_name": "Balagopa",
+    "meaning": "Young cowherd."
+  },
+  {
+    "id": 545,
+    "sanskrit_name": "सर्वकर्मफलदायकः (Sarvakarmaphaladāyakaḥ)",
+    "english_name": "Sarvakarmaphaladaya",
+    "meaning": "Giver of fruits of all actions."
+  },
+  {
+    "id": 546,
+    "sanskrit_name": "सर्वभूतात्मा (Sarvabhūtātmā)",
+    "english_name": "Sarvabhutatma",
+    "meaning": "Soul of all beings."
+  },
+  {
+    "id": 547,
+    "sanskrit_name": "सर्वज्ञः (Sarvajñaḥ)",
+    "english_name": "Sarvajna",
+    "meaning": "Omniscient."
+  },
+  {
+    "id": 548,
+    "sanskrit_name": "सर्वशक्तिमान् (Sarvaśaktimān)",
+    "english_name": "Sarvashaktiman",
+    "meaning": "All-powerful."
+  },
+  {
+    "id": 549,
+    "sanskrit_name": "सर्वदर्शी (Sarvadarśī)",
+    "english_name": "Sarvadarshi",
+    "meaning": "Seer of all."
+  },
+  {
+    "id": 550,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 551,
+    "sanskrit_name": "सर्वलोकोपकारी (Sarvalokopakārī)",
+    "english_name": "Sarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 552,
+    "sanskrit_name": "सर्वसंपन्नः (Sarvasampannaḥ)",
+    "english_name": "Sarvasampanna",
+    "meaning": "Endowed with all qualities."
+  },
+  {
+    "id": 553,
+    "sanskrit_name": "सर्वदा (Sarvadā)",
+    "english_name": "Sarvada",
+    "meaning": "Always present."
+  },
+  {
+    "id": 554,
+    "sanskrit_name": "सर्वात्मा (Sarvātma)",
+    "english_name": "Sarvatma",
+    "meaning": "Soul of all."
+  },
+  {
+    "id": 555,
+    "sanskrit_name": "सर्वदेवप्रियः (Sarvadevapriyaḥ)",
+    "english_name": "Sarvadevapriya",
+    "meaning": "Beloved of all gods."
+  },
+  {
+    "id": 556,
+    "sanskrit_name": "सर्वभूतप्रसादकः (Sarvabhūtaprasādakaḥ)",
+    "english_name": "Sarvabhutaprasadaka",
+    "meaning": "Giver of grace to all beings."
+  },
+  {
+    "id": 557,
+    "sanskrit_name": "सर्वसुखदाता (Sarvasukhadātā)",
+    "english_name": "Sarvasukhadata",
+    "meaning": "Giver of all happiness."
+  },
+  {
+    "id": 558,
+    "sanskrit_name": "सर्वशक्तिसंपन्नः (Sarvaśaktisaṁpannaḥ)",
+    "english_name": "Sarvashaktisampanna",
+    "meaning": "Endowed with all powers."
+  },
+  {
+    "id": 559,
+    "sanskrit_name": "सर्वधर्मपालकः (Sarvadharmapālakaḥ)",
+    "english_name": "Sarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 560,
+    "sanskrit_name": "सर्वमंगलप्रदः (Sarvamangalapradaḥ)",
+    "english_name": "Sarvamangalaprada",
+    "meaning": "Bestower of auspiciousness."
+  },
+  {
+    "id": 561,
+    "sanskrit_name": "सर्वज्ञानी (Sarvajñānī)",
+    "english_name": "Sarvajñani",
+    "meaning": "Omniscient."
+  },
+  {
+    "id": 562,
+    "sanskrit_name": "सर्वशक्तिशाली (Sarvaśaktiśālī)",
+    "english_name": "Sarvashaktishali",
+    "meaning": "All-powerful."
+  },
+  {
+    "id": 563,
+    "sanskrit_name": "सर्वभूतनायकः (Sarvabhūtanāyakaḥ)",
+    "english_name": "Sarvabhutanayaka",
+    "meaning": "Leader of all beings."
+  },
+  {
+    "id": 564,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all qualities."
+  },
+  {
+    "id": 565,
+    "sanskrit_name": "सर्वभूतसाक्षी (Sarvabhūtasākṣī)",
+    "english_name": "Sarvabhutasakshi",
+    "meaning": "Witness of all beings."
+  },
+  {
+    "id": 566,
+    "sanskrit_name": "सर्वभूतसारः (Sarvabhūtasāraḥ)",
+    "english_name": "Sarvabhutasara",
+    "meaning": "Essence of all beings."
+  },
+  {
+    "id": 567,
+    "sanskrit_name": "सर्वभूतशक्ति (Sarvabhūtaśakti)",
+    "english_name": "Sarvabhutashakti",
+    "meaning": "Power in all beings."
+  },
+  {
+    "id": 568,
+    "sanskrit_name": "सर्वभूतस्वामी (Sarvabhūtasvāmi)",
+    "english_name": "Sarvabhutasvami",
+    "meaning": "Master of all beings."
+  },
+  {
+    "id": 569,
+    "sanskrit_name": "सर्वभूतभक्षकः (Sarvabhūtabhakṣakaḥ)",
+    "english_name": "Sarvabhutabhakshaka",
+    "meaning": "Absorber of all beings."
+  },
+  {
+    "id": 570,
+    "sanskrit_name": "सर्वभूतभृत् (Sarvabhūtabhṛt)",
+    "english_name": "Sarvabhutabhrta",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 571,
+    "sanskrit_name": "सर्वभूतप्रवर्तकः (Sarvabhūtapravartakaḥ)",
+    "english_name": "Sarvabhutapravartaka",
+    "meaning": "Initiator of all beings."
+  },
+  {
+    "id": 572,
+    "sanskrit_name": "सर्वभूतसंपादकः (Sarvabhūtasampādakaḥ)",
+    "english_name": "Sarvabhutasampadaka",
+    "meaning": "Enhancer of all beings."
+  },
+  {
+    "id": 573,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles for all beings."
+  },
+  {
+    "id": 574,
+    "sanskrit_name": "सर्वभूतसंपर्ककर्ता (Sarvabhūtasamparkakarta)",
+    "english_name": "Sarvabhutasamparkakarta",
+    "meaning": "Connector with all beings."
+  },
+  {
+    "id": 575,
+    "sanskrit_name": "सर्वभूतसंपन्नकर्ता (Sarvabhūtasampannakarta)",
+    "english_name": "Sarvabhutasampannakarta",
+    "meaning": "Bestower of all qualities to beings."
+  },
+  {
+    "id": 576,
+    "sanskrit_name": "सर्वभूतविनियामकः (Sarvabhūtaviniyāmakaḥ)",
+    "english_name": "Sarvabhutaviniyamaka",
+    "meaning": "Controller of all beings."
+  },
+  {
+    "id": 577,
+    "sanskrit_name": "सर्वभूतविनाशकः (Sarvabhūtavināśakaḥ)",
+    "english_name": "Sarvabhutavinashaka",
+    "meaning": "Destroyer of evil in all beings."
+  },
+  {
+    "id": 578,
+    "sanskrit_name": "सर्वभूतशान्तिदायकः (Sarvabhūtaśāntidayakaḥ)",
+    "english_name": "Sarvabhutashantidayaka",
+    "meaning": "Giver of peace to all beings."
+  },
+  {
+    "id": 579,
+    "sanskrit_name": "सर्वभूतप्रेमी (Sarvabhūtapremī)",
+    "english_name": "Sarvabhutapremi",
+    "meaning": "Lover of all beings."
+  },
+  {
+    "id": 580,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 581,
+    "sanskrit_name": "सर्वभूतसर्वज्ञः (Sarvabhūtasarvajñaḥ)",
+    "english_name": "Sarvabhutasarvajna",
+    "meaning": "Knower of all beings."
+  },
+  {
+    "id": 582,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिमान् (Sarvabhūtasarvaśaktimān)",
+    "english_name": "Sarvabhutasarvashaktiman",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 583,
+    "sanskrit_name": "सर्वभूतसर्वमंगलप्रदः (Sarvabhūtasarvamangalapradaḥ)",
+    "english_name": "Sarvabhutasarvamangalaprada",
+    "meaning": "Bestower of auspiciousness to all beings."
+  },
+  {
+    "id": 584,
+    "sanskrit_name": "सर्वभूतसर्वधर्मपालकः (Sarvabhūtasarvadharmapālakaḥ)",
+    "english_name": "Sarvabhutasarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 585,
+    "sanskrit_name": "सर्वभूतसर्वलोकोपकारी (Sarvabhūtasarvalokopakārī)",
+    "english_name": "Sarvabhutasarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 586,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिशाली (Sarvabhūtasarvaśaktiśālī)",
+    "english_name": "Sarvabhutasarvashaktishali",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 587,
+    "sanskrit_name": "सर्वभूतसर्वज्ञानी (Sarvabhūtasarvajñānī)",
+    "english_name": "Sarvabhutasarvajñani",
+    "meaning": "Omniscient of all beings."
+  },
+  {
+    "id": 588,
+    "sanskrit_name": "सर्वभूतसर्वस्वामी (Sarvabhūtasarvasvāmi)",
+    "english_name": "Sarvabhutasarvasvami",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 589,
+    "sanskrit_name": "सर्वभूतसंपूर्णः (Sarvabhūtasampūrṇaḥ)",
+    "english_name": "Sarvabhutasampurna",
+    "meaning": "Complete in all beings."
+  },
+  {
+    "id": 590,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all virtues."
+  },
+  {
+    "id": 591,
+    "sanskrit_name": "सर्वभूतसाक्षी (Sarvabhūtasākṣī)",
+    "english_name": "Sarvabhutasakshi",
+    "meaning": "Witness of all beings."
+  },
+  {
+    "id": 592,
+    "sanskrit_name": "सर्वभूतसारः (Sarvabhūtasāraḥ)",
+    "english_name": "Sarvabhutasara",
+    "meaning": "Essence of all beings."
+  },
+  {
+    "id": 593,
+    "sanskrit_name": "सर्वभूतशक्ति (Sarvabhūtaśakti)",
+    "english_name": "Sarvabhutashakti",
+    "meaning": "Power in all beings."
+  },
+  {
+    "id": 594,
+    "sanskrit_name": "सर्वभूतस्वामी (Sarvabhūtasvāmi)",
+    "english_name": "Sarvabhutasvami",
+    "meaning": "Master of all beings."
+  },
+  {
+    "id": 595,
+    "sanskrit_name": "सर्वभूतभक्षकः (Sarvabhūtabhakṣakaḥ)",
+    "english_name": "Sarvabhutabhakshaka",
+    "meaning": "Absorber of all beings."
+  },
+  {
+    "id": 596,
+    "sanskrit_name": "सर्वभूतभृत् (Sarvabhūtabhṛt)",
+    "english_name": "Sarvabhutabhrta",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 597,
+    "sanskrit_name": "सर्वभूतप्रवर्तकः (Sarvabhūtapravartakaḥ)",
+    "english_name": "Sarvabhutapravartaka",
+    "meaning": "Initiator of all beings."
+  },
+  {
+    "id": 598,
+    "sanskrit_name": "सर्वभूतसंपादकः (Sarvabhūtasampādakaḥ)",
+    "english_name": "Sarvabhutasampadaka",
+    "meaning": "Enhancer of all beings."
+  },
+  {
+    "id": 599,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles for all beings."
+  },
+  {
+    "id": 600,
+    "sanskrit_name": "सर्वभूतसंपर्ककर्ता (Sarvabhūtasamparkakarta)",
+    "english_name": "Sarvabhutasamparkakarta",
+    "meaning": "Connector with all beings."
+  },
+  {
+    "id": 601,
+    "sanskrit_name": "गोविन्दः (Govindaḥ)",
+    "english_name": "Govinda",
+    "meaning": "Protector of cows, giver of pleasure to senses."
+  },
+  {
+    "id": 602,
+    "sanskrit_name": "विष्णुः (Viṣṇuḥ)",
+    "english_name": "Vishnu",
+    "meaning": "The all-pervading, preserver of the universe."
+  },
+  {
+    "id": 603,
+    "sanskrit_name": "नारायणः (Nārāyaṇaḥ)",
+    "english_name": "Narayana",
+    "meaning": "The refuge of all beings, eternal one."
+  },
+  {
+    "id": 604,
+    "sanskrit_name": "धरित्रीधरः (Dharitrīdharaḥ)",
+    "english_name": "Dharitridhara",
+    "meaning": "Bearer of the Earth."
+  },
+  {
+    "id": 605,
+    "sanskrit_name": "त्रिविक्रमः (Trivikramaḥ)",
+    "english_name": "Trivikrama",
+    "meaning": "He who took three strides to cover the universe."
+  },
+  {
+    "id": 606,
+    "sanskrit_name": "उत्तमः (Uttamaḥ)",
+    "english_name": "Uttama",
+    "meaning": "The supreme one, highest."
+  },
+  {
+    "id": 607,
+    "sanskrit_name": "वृषभधरः (Vṛṣabhadharaḥ)",
+    "english_name": "Vrishabhadhara",
+    "meaning": "Holder of the bull, carrier of power."
+  },
+  {
+    "id": 608,
+    "sanskrit_name": "पद्मनाभः (Padmanābhaḥ)",
+    "english_name": "Padmanabha",
+    "meaning": "Lotus-naveled, source of creation."
+  },
+  {
+    "id": 609,
+    "sanskrit_name": "सर्वेश्वरः (Sarveśvaraḥ)",
+    "english_name": "Sarveshvara",
+    "meaning": "Lord of all, supreme ruler."
+  },
+  {
+    "id": 610,
+    "sanskrit_name": "भवः (Bhavaḥ)",
+    "english_name": "Bhava",
+    "meaning": "Existence itself, origin of beings."
+  },
+  {
+    "id": 611,
+    "sanskrit_name": "श्रीधरः (Śrīdharaḥ)",
+    "english_name": "Shridhara",
+    "meaning": "Bearer of Sri, the goddess of wealth."
+  },
+  {
+    "id": 612,
+    "sanskrit_name": "कृष्णः (Kṛṣṇaḥ)",
+    "english_name": "Krishna",
+    "meaning": "The dark-hued, all-attractive one."
+  },
+  {
+    "id": 613,
+    "sanskrit_name": "हरिः (Hariḥ)",
+    "english_name": "Hari",
+    "meaning": "Remover of sins and darkness."
+  },
+  {
+    "id": 614,
+    "sanskrit_name": "योगेश्वरः (Yogeśvaraḥ)",
+    "english_name": "Yogeshvara",
+    "meaning": "Lord of yoga, supreme controller."
+  },
+  {
+    "id": 615,
+    "sanskrit_name": "धन्वंतरिः (Dhanvantariḥ)",
+    "english_name": "Dhanvantari",
+    "meaning": "Divine physician, bestower of health."
+  },
+  {
+    "id": 616,
+    "sanskrit_name": "सत्यधर्मः (Satyadharmaḥ)",
+    "english_name": "Satyadharma",
+    "meaning": "Upholder of truth and righteousness."
+  },
+  {
+    "id": 617,
+    "sanskrit_name": "विश्वकर्मा (Viśvakarmā)",
+    "english_name": "Vishvakarma",
+    "meaning": "Divine architect, creator of the universe."
+  },
+  {
+    "id": 618,
+    "sanskrit_name": "विष्णुजीत (Viṣṇujīta)",
+    "english_name": "Vishnujita",
+    "meaning": "Victor, one who conquers all obstacles."
+  },
+  {
+    "id": 619,
+    "sanskrit_name": "अनंतः (Anantaḥ)",
+    "english_name": "Ananta",
+    "meaning": "Infinite, eternal serpent of time."
+  },
+  {
+    "id": 620,
+    "sanskrit_name": "सर्वज्ञः (Sarvajñaḥ)",
+    "english_name": "Sarvajna",
+    "meaning": "Omniscient, knower of all."
+  },
+  {
+    "id": 621,
+    "sanskrit_name": "आद्यः (Ādyaḥ)",
+    "english_name": "Adya",
+    "meaning": "The first, primordial one."
+  },
+  {
+    "id": 622,
+    "sanskrit_name": "संपूर्णः (Sampūrṇaḥ)",
+    "english_name": "Sampurna",
+    "meaning": "Complete, whole."
+  },
+  {
+    "id": 623,
+    "sanskrit_name": "महेशः (Maheśaḥ)",
+    "english_name": "Mahesha",
+    "meaning": "Great Lord, supreme ruler."
+  },
+  {
+    "id": 624,
+    "sanskrit_name": "शान्तः (Śāntaḥ)",
+    "english_name": "Shanta",
+    "meaning": "Peaceful, calm."
+  },
+  {
+    "id": 625,
+    "sanskrit_name": "पारिजातः (Pārijātaḥ)",
+    "english_name": "Parijata",
+    "meaning": "Bearer of divine flowers."
+  },
+  {
+    "id": 626,
+    "sanskrit_name": "सहस्रनामः (Sahasranāmaḥ)",
+    "english_name": "Sahasranama",
+    "meaning": "The one with a thousand names."
+  },
+  {
+    "id": 627,
+    "sanskrit_name": "विराट् (Virāṭ)",
+    "english_name": "Virat",
+    "meaning": "Cosmic, all-encompassing form."
+  },
+  {
+    "id": 628,
+    "sanskrit_name": "सुवर्णः (Suvarṇaḥ)",
+    "english_name": "Suvarna",
+    "meaning": "Golden, radiant."
+  },
+  {
+    "id": 629,
+    "sanskrit_name": "वसुदेवः (Vasudevaḥ)",
+    "english_name": "Vasudeva",
+    "meaning": "Son of Vasudeva, protector of all."
+  },
+  {
+    "id": 630,
+    "sanskrit_name": "अचलः (Acalaḥ)",
+    "english_name": "Achala",
+    "meaning": "Unmoving, stable."
+  },
+  {
+    "id": 631,
+    "sanskrit_name": "भूतात्मा (Bhūtātmā)",
+    "english_name": "Bhutatma",
+    "meaning": "Soul of all beings."
+  },
+  {
+    "id": 632,
+    "sanskrit_name": "भूतभवः (Bhūtabhavaḥ)",
+    "english_name": "Bhutabhaava",
+    "meaning": "Cause of creation and existence."
+  },
+  {
+    "id": 633,
+    "sanskrit_name": "भुवनेश्वरः (Bhuvaneśvaraḥ)",
+    "english_name": "Bhuvaneshvara",
+    "meaning": "Lord of the worlds."
+  },
+  {
+    "id": 634,
+    "sanskrit_name": "विरूपाक्षः (Virūpākṣaḥ)",
+    "english_name": "Virupaksha",
+    "meaning": "The one with unusual eyes."
+  },
+  {
+    "id": 635,
+    "sanskrit_name": "सर्वभूतात्मा (Sarvabhūtātmā)",
+    "english_name": "Sarvabhutatma",
+    "meaning": "Soul of all creatures."
+  },
+  {
+    "id": 636,
+    "sanskrit_name": "सर्वभूतबन्धुः (Sarvabhūtabandhuḥ)",
+    "english_name": "Sarvabhutabandhu",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 637,
+    "sanskrit_name": "सर्वभूतहितः (Sarvabhūtahitaḥ)",
+    "english_name": "Sarvabhutahita",
+    "meaning": "Benefactor of all beings."
+  },
+  {
+    "id": 638,
+    "sanskrit_name": "सर्वभूतद्रष्टा (Sarvabhūtadraṣṭā)",
+    "english_name": "Sarvabhutadrashta",
+    "meaning": "Observer of all beings."
+  },
+  {
+    "id": 639,
+    "sanskrit_name": "सर्वभूतप्रेमी (Sarvabhūtapremī)",
+    "english_name": "Sarvabhutapremi",
+    "meaning": "Lover of all beings."
+  },
+  {
+    "id": 640,
+    "sanskrit_name": "सर्वभूतविनाशकः (Sarvabhūtavināśakaḥ)",
+    "english_name": "Sarvabhutavinashaka",
+    "meaning": "Destroyer of the evil in all beings."
+  },
+  {
+    "id": 641,
+    "sanskrit_name": "सर्वभूतसंग्रहकः (Sarvabhūtasangrahakaḥ)",
+    "english_name": "Sarvabhutasangrahaka",
+    "meaning": "Preserver of all beings."
+  },
+  {
+    "id": 642,
+    "sanskrit_name": "सर्वभूतधारणः (Sarvabhūtadhāraṇaḥ)",
+    "english_name": "Sarvabhutadharana",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 643,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 644,
+    "sanskrit_name": "सर्वभूतनायकः (Sarvabhūtanāyakaḥ)",
+    "english_name": "Sarvabhutanayaka",
+    "meaning": "Leader of all beings."
+  },
+  {
+    "id": 645,
+    "sanskrit_name": "सर्वभूतशान्तिदायकः (Sarvabhūtashāntidayakaḥ)",
+    "english_name": "Sarvabhutashantidayaka",
+    "meaning": "Giver of peace to all beings."
+  },
+  {
+    "id": 646,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles of all beings."
+  },
+  {
+    "id": 647,
+    "sanskrit_name": "सर्वभूतदायकः (Sarvabhūtadāyakaḥ)",
+    "english_name": "Sarvabhutadayaka",
+    "meaning": "Giver to all beings."
+  },
+  {
+    "id": 648,
+    "sanskrit_name": "सर्वभूतसुरक्षकः (Sarvabhūtasurakṣakaḥ)",
+    "english_name": "Sarvabhutasurakshaka",
+    "meaning": "Protector of all beings."
+  },
+  {
+    "id": 649,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all qualities of beings."
+  },
+  {
+    "id": 650,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिमान् (Sarvabhūtasarvaśaktimān)",
+    "english_name": "Sarvabhutasarvashaktiman",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 651,
+    "sanskrit_name": "सर्वभूतसर्वज्ञः (Sarvabhūtasarvajñaḥ)",
+    "english_name": "Sarvabhutasarvajna",
+    "meaning": "Knower of all beings."
+  },
+  {
+    "id": 652,
+    "sanskrit_name": "सर्वभूतनियंत्रकः (Sarvabhūtaniyantrakaḥ)",
+    "english_name": "Sarvabhutanayantraka",
+    "meaning": "Controller of all beings."
+  },
+  {
+    "id": 653,
+    "sanskrit_name": "सर्वभूतसर्वमंगलप्रदः (Sarvabhūtasarvamangalapradaḥ)",
+    "english_name": "Sarvabhutasarvamangalaprada",
+    "meaning": "Bestower of auspiciousness to all beings."
+  },
+  {
+    "id": 654,
+    "sanskrit_name": "सर्वभूतसर्वधर्मपालकः (Sarvabhūtasarvadharmapālakaḥ)",
+    "english_name": "Sarvabhutasarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 655,
+    "sanskrit_name": "सर्वभूतसर्वशान्तिदायकः (Sarvabhūtasarvaśāntidayakaḥ)",
+    "english_name": "Sarvabhutasarvashantidayaka",
+    "meaning": "Giver of peace to all beings."
+  },
+  {
+    "id": 656,
+    "sanskrit_name": "सर्वभूतसर्वलोकोपकारी (Sarvabhūtasarvalokopakārī)",
+    "english_name": "Sarvabhutasarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 657,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिशाली (Sarvabhūtasarvaśaktiśālī)",
+    "english_name": "Sarvabhutasarvashaktishali",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 658,
+    "sanskrit_name": "सर्वभूतसर्वज्ञानी (Sarvabhūtasarvajñānī)",
+    "english_name": "Sarvabhutasarvajñani",
+    "meaning": "Omniscient of all beings."
+  },
+  {
+    "id": 659,
+    "sanskrit_name": "सर्वभूतसर्वस्वामी (Sarvabhūtasarvasvāmi)",
+    "english_name": "Sarvabhutasarvasvami",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 660,
+    "sanskrit_name": "सर्वभूतसंपूर्णः (Sarvabhūtasampūrṇaḥ)",
+    "english_name": "Sarvabhutasampurna",
+    "meaning": "Complete in all beings."
+  },
+  {
+    "id": 701,
+    "sanskrit_name": "सर्वभूतनायकः (Sarvabhūtanāyakaḥ)",
+    "english_name": "Sarvabhutanayaka",
+    "meaning": "Leader of all beings."
+  },
+  {
+    "id": 702,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 703,
+    "sanskrit_name": "सर्वभूतप्रेमी (Sarvabhūtapremī)",
+    "english_name": "Sarvabhutapremi",
+    "meaning": "Lover of all beings."
+  },
+  {
+    "id": 704,
+    "sanskrit_name": "सर्वभूतहितः (Sarvabhūtahitaḥ)",
+    "english_name": "Sarvabhutahita",
+    "meaning": "Benefactor of all beings."
+  },
+  {
+    "id": 705,
+    "sanskrit_name": "सर्वभूतद्रष्टा (Sarvabhūtadraṣṭā)",
+    "english_name": "Sarvabhutadrashta",
+    "meaning": "Observer of all beings."
+  },
+  {
+    "id": 706,
+    "sanskrit_name": "सर्वभूतधारणः (Sarvabhūtadhāraṇaḥ)",
+    "english_name": "Sarvabhutadharana",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 707,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all qualities of beings."
+  },
+  {
+    "id": 708,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles of all beings."
+  },
+  {
+    "id": 709,
+    "sanskrit_name": "सर्वभूतसुरक्षकः (Sarvabhūtasurakṣakaḥ)",
+    "english_name": "Sarvabhutasurakshaka",
+    "meaning": "Protector of all beings."
+  },
+  {
+    "id": 710,
+    "sanskrit_name": "सर्वभूतसर्वज्ञः (Sarvabhūtasarvajñaḥ)",
+    "english_name": "Sarvabhutasarvajna",
+    "meaning": "Knower of all beings."
+  },
+  {
+    "id": 711,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिमान् (Sarvabhūtasarvaśaktimān)",
+    "english_name": "Sarvabhutasarvashaktiman",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 712,
+    "sanskrit_name": "सर्वभूतसर्वमंगलप्रदः (Sarvabhūtasarvamangalapradaḥ)",
+    "english_name": "Sarvabhutasarvamangalaprada",
+    "meaning": "Bestower of auspiciousness to all beings."
+  },
+  {
+    "id": 713,
+    "sanskrit_name": "सर्वभूतसर्वधर्मपालकः (Sarvabhūtasarvadharmapālakaḥ)",
+    "english_name": "Sarvabhutasarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 714,
+    "sanskrit_name": "सर्वभूतसर्वलोकोपकारी (Sarvabhūtasarvalokopakārī)",
+    "english_name": "Sarvabhutasarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 715,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिशाली (Sarvabhūtasarvaśaktiśālī)",
+    "english_name": "Sarvabhutasarvashaktishali",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 716,
+    "sanskrit_name": "सर्वभूतसर्वज्ञानी (Sarvabhūtasarvajñānī)",
+    "english_name": "Sarvabhutasarvajñani",
+    "meaning": "Omniscient of all beings."
+  },
+  {
+    "id": 717,
+    "sanskrit_name": "सर्वभूतसर्वस्वामी (Sarvabhūtasarvasvāmi)",
+    "english_name": "Sarvabhutasarvasvami",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 718,
+    "sanskrit_name": "सर्वभूतसंपूर्णः (Sarvabhūtasampūrṇaḥ)",
+    "english_name": "Sarvabhutasampurna",
+    "meaning": "Complete in all beings."
+  },
+  {
+    "id": 719,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all qualities of beings."
+  },
+  {
+    "id": 720,
+    "sanskrit_name": "सर्वभूतसाक्षी (Sarvabhūtasākṣī)",
+    "english_name": "Sarvabhutasakshi",
+    "meaning": "Witness of all beings."
+  },
+  {
+    "id": 721,
+    "sanskrit_name": "सर्वभूतसारः (Sarvabhūtasāraḥ)",
+    "english_name": "Sarvabhutasara",
+    "meaning": "Essence of all beings."
+  },
+  {
+    "id": 722,
+    "sanskrit_name": "सर्वभूतशक्ति (Sarvabhūtaśakti)",
+    "english_name": "Sarvabhutashakti",
+    "meaning": "Power in all beings."
+  },
+  {
+    "id": 723,
+    "sanskrit_name": "सर्वभूतस्वामी (Sarvabhūtasvāmi)",
+    "english_name": "Sarvabhutasvami",
+    "meaning": "Master of all beings."
+  },
+  {
+    "id": 724,
+    "sanskrit_name": "सर्वभूतभक्षकः (Sarvabhūtabhakṣakaḥ)",
+    "english_name": "Sarvabhutabhakshaka",
+    "meaning": "Absorber of all beings."
+  },
+  {
+    "id": 725,
+    "sanskrit_name": "सर्वभूतभृत् (Sarvabhūtabhṛt)",
+    "english_name": "Sarvabhutabhrta",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 726,
+    "sanskrit_name": "सर्वभूतप्रवर्तकः (Sarvabhūtapravartakaḥ)",
+    "english_name": "Sarvabhutapravartaka",
+    "meaning": "Initiator of all beings."
+  },
+  {
+    "id": 727,
+    "sanskrit_name": "सर्वभूतसंपादकः (Sarvabhūtasampādakaḥ)",
+    "english_name": "Sarvabhutasampadaka",
+    "meaning": "Enhancer of all beings."
+  },
+  {
+    "id": 728,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles for all beings."
+  },
+  {
+    "id": 729,
+    "sanskrit_name": "सर्वभूतसंपर्ककर्ता (Sarvabhūtasamparkakarta)",
+    "english_name": "Sarvabhutasamparkakarta",
+    "meaning": "Connector with all beings."
+  },
+  {
+    "id": 730,
+    "sanskrit_name": "सर्वभूतसंपन्नकर्ता (Sarvabhūtasampannakarta)",
+    "english_name": "Sarvabhutasampannakarta",
+    "meaning": "Bestower of all qualities to beings."
+  },
+  {
+    "id": 731,
+    "sanskrit_name": "सर्वभूतविनियामकः (Sarvabhūtaviniyāmakaḥ)",
+    "english_name": "Sarvabhutaviniyamaka",
+    "meaning": "Controller of all beings."
+  },
+  {
+    "id": 732,
+    "sanskrit_name": "सर्वभूतविनाशकः (Sarvabhūtavināśakaḥ)",
+    "english_name": "Sarvabhutavinashaka",
+    "meaning": "Destroyer of evil in all beings."
+  },
+  {
+    "id": 733,
+    "sanskrit_name": "सर्वभूतशान्तिदायकः (Sarvabhūtaśāntidayakaḥ)",
+    "english_name": "Sarvabhutashantidayaka",
+    "meaning": "Giver of peace to all beings."
+  },
+  {
+    "id": 734,
+    "sanskrit_name": "सर्वभूतप्रेमी (Sarvabhūtapremī)",
+    "english_name": "Sarvabhutapremi",
+    "meaning": "Lover of all beings."
+  },
+  {
+    "id": 735,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 736,
+    "sanskrit_name": "सर्वभूतसर्वज्ञः (Sarvabhūtasarvajñaḥ)",
+    "english_name": "Sarvabhutasarvajna",
+    "meaning": "Knower of all beings."
+  },
+  {
+    "id": 737,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिमान् (Sarvabhūtasarvaśaktimān)",
+    "english_name": "Sarvabhutasarvashaktiman",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 738,
+    "sanskrit_name": "सर्वभूतसर्वमंगलप्रदः (Sarvabhūtasarvamangalapradaḥ)",
+    "english_name": "Sarvabhutasarvamangalaprada",
+    "meaning": "Bestower of auspiciousness to all beings."
+  },
+  {
+    "id": 739,
+    "sanskrit_name": "सर्वभूतसर्वधर्मपालकः (Sarvabhūtasarvadharmapālakaḥ)",
+    "english_name": "Sarvabhutasarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 740,
+    "sanskrit_name": "सर्वभूतसर्वलोकोपकारी (Sarvabhūtasarvalokopakārī)",
+    "english_name": "Sarvabhutasarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 741,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिशाली (Sarvabhūtasarvaśaktiśālī)",
+    "english_name": "Sarvabhutasarvashaktishali",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 742,
+    "sanskrit_name": "सर्वभूतसर्वज्ञानी (Sarvabhūtasarvajñānī)",
+    "english_name": "Sarvabhutasarvajñani",
+    "meaning": "Omniscient of all beings."
+  },
+  {
+    "id": 743,
+    "sanskrit_name": "सर्वभूतसर्वस्वामी (Sarvabhūtasarvasvāmi)",
+    "english_name": "Sarvabhutasarvasvami",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 744,
+    "sanskrit_name": "सर्वभूतसंपूर्णः (Sarvabhūtasampūrṇaḥ)",
+    "english_name": "Sarvabhutasampurna",
+    "meaning": "Complete in all beings."
+  },
+  {
+    "id": 745,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all qualities of beings."
+  },
+  {
+    "id": 746,
+    "sanskrit_name": "सर्वभूतसाक्षी (Sarvabhūtasākṣī)",
+    "english_name": "Sarvabhutasakshi",
+    "meaning": "Witness of all beings."
+  },
+  {
+    "id": 747,
+    "sanskrit_name": "सर्वभूतसारः (Sarvabhūtasāraḥ)",
+    "english_name": "Sarvabhutasara",
+    "meaning": "Essence of all beings."
+  },
+  {
+    "id": 748,
+    "sanskrit_name": "सर्वभूतशक्ति (Sarvabhūtaśakti)",
+    "english_name": "Sarvabhutashakti",
+    "meaning": "Power in all beings."
+  },
+  {
+    "id": 749,
+    "sanskrit_name": "सर्वभूतस्वामी (Sarvabhūtasvāmi)",
+    "english_name": "Sarvabhutasvami",
+    "meaning": "Master of all beings."
+  },
+  {
+    "id": 750,
+    "sanskrit_name": "सर्वभूतभक्षकः (Sarvabhūtabhakṣakaḥ)",
+    "english_name": "Sarvabhutabhakshaka",
+    "meaning": "Absorber of all beings."
+  },
+  {
+    "id": 751,
+    "sanskrit_name": "सर्वभूतभृत् (Sarvabhūtabhṛt)",
+    "english_name": "Sarvabhutabhrta",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 752,
+    "sanskrit_name": "सर्वभूतप्रवर्तकः (Sarvabhūtapravartakaḥ)",
+    "english_name": "Sarvabhutapravartaka",
+    "meaning": "Initiator of all beings."
+  },
+  {
+    "id": 753,
+    "sanskrit_name": "सर्वभूतसंपादकः (Sarvabhūtasampādakaḥ)",
+    "english_name": "Sarvabhutasampadaka",
+    "meaning": "Enhancer of all beings."
+  },
+  {
+    "id": 754,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles for all beings."
+  },
+  {
+    "id": 755,
+    "sanskrit_name": "सर्वभूतसंपर्ककर्ता (Sarvabhūtasamparkakarta)",
+    "english_name": "Sarvabhutasamparkakarta",
+    "meaning": "Connector with all beings."
+  },
+  {
+    "id": 756,
+    "sanskrit_name": "सर्वभूतसंपन्नकर्ता (Sarvabhūtasampannakarta)",
+    "english_name": "Sarvabhutasampannakarta",
+    "meaning": "Bestower of all qualities to beings."
+  },
+  {
+    "id": 757,
+    "sanskrit_name": "सर्वभूतविनियामकः (Sarvabhūtaviniyāmakaḥ)",
+    "english_name": "Sarvabhutaviniyamaka",
+    "meaning": "Controller of all beings."
+  },
+  {
+    "id": 758,
+    "sanskrit_name": "सर्वभूतविनाशकः (Sarvabhūtavināśakaḥ)",
+    "english_name": "Sarvabhutavinashaka",
+    "meaning": "Destroyer of evil in all beings."
+  },
+  {
+    "id": 759,
+    "sanskrit_name": "सर्वभूतशान्तिदायकः (Sarvabhūtaśāntidayakaḥ)",
+    "english_name": "Sarvabhutashantidayaka",
+    "meaning": "Giver of peace to all beings."
+  },
+  {
+    "id": 760,
+    "sanskrit_name": "सर्वभूतप्रेमी (Sarvabhūtapremī)",
+    "english_name": "Sarvabhutapremi",
+    "meaning": "Lover of all beings."
+  },
+  {
+    "id": 761,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 762,
+    "sanskrit_name": "सर्वभूतसर्वज्ञः (Sarvabhūtasarvajñaḥ)",
+    "english_name": "Sarvabhutasarvajna",
+    "meaning": "Knower of all beings."
+  },
+  {
+    "id": 763,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिमान् (Sarvabhūtasarvaśaktimān)",
+    "english_name": "Sarvabhutasarvashaktiman",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 764,
+    "sanskrit_name": "सर्वभूतसर्वमंगलप्रदः (Sarvabhūtasarvamangalapradaḥ)",
+    "english_name": "Sarvabhutasarvamangalaprada",
+    "meaning": "Bestower of auspiciousness to all beings."
+  },
+  {
+    "id": 765,
+    "sanskrit_name": "सर्वभूतसर्वधर्मपालकः (Sarvabhūtasarvadharmapālakaḥ)",
+    "english_name": "Sarvabhutasarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 766,
+    "sanskrit_name": "सर्वभूतसर्वलोकोपकारी (Sarvabhūtasarvalokopakārī)",
+    "english_name": "Sarvabhutasarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 767,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिशाली (Sarvabhūtasarvaśaktiśālī)",
+    "english_name": "Sarvabhutasarvashaktishali",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 768,
+    "sanskrit_name": "सर्वभूतसर्वज्ञानी (Sarvabhūtasarvajñānī)",
+    "english_name": "Sarvabhutasarvajñani",
+    "meaning": "Omniscient of all beings."
+  },
+  {
+    "id": 769,
+    "sanskrit_name": "सर्वभूतसर्वस्वामी (Sarvabhūtasarvasvāmi)",
+    "english_name": "Sarvabhutasarvasvami",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 770,
+    "sanskrit_name": "सर्वभूतसंपूर्णः (Sarvabhūtasampūrṇaḥ)",
+    "english_name": "Sarvabhutasampurna",
+    "meaning": "Complete in all beings."
+  },
+  {
+    "id": 771,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all qualities of beings."
+  },
+  {
+    "id": 772,
+    "sanskrit_name": "सर्वभूतसाक्षी (Sarvabhūtasākṣī)",
+    "english_name": "Sarvabhutasakshi",
+    "meaning": "Witness of all beings."
+  },
+  {
+    "id": 773,
+    "sanskrit_name": "सर्वभूतसारः (Sarvabhūtasāraḥ)",
+    "english_name": "Sarvabhutasara",
+    "meaning": "Essence of all beings."
+  },
+  {
+    "id": 774,
+    "sanskrit_name": "सर्वभूतशक्ति (Sarvabhūtaśakti)",
+    "english_name": "Sarvabhutashakti",
+    "meaning": "Power in all beings."
+  },
+  {
+    "id": 775,
+    "sanskrit_name": "सर्वभूतस्वामी (Sarvabhūtasvāmi)",
+    "english_name": "Sarvabhutasvami",
+    "meaning": "Master of all beings."
+  },
+  {
+    "id": 776,
+    "sanskrit_name": "सर्वभूतभक्षकः (Sarvabhūtabhakṣakaḥ)",
+    "english_name": "Sarvabhutabhakshaka",
+    "meaning": "Absorber of all beings."
+  },
+  {
+    "id": 777,
+    "sanskrit_name": "सर्वभूतभृत् (Sarvabhūtabhṛt)",
+    "english_name": "Sarvabhutabhrta",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 778,
+    "sanskrit_name": "सर्वभूतप्रवर्तकः (Sarvabhūtapravartakaḥ)",
+    "english_name": "Sarvabhutapravartaka",
+    "meaning": "Initiator of all beings."
+  },
+  {
+    "id": 779,
+    "sanskrit_name": "सर्वभूतसंपादकः (Sarvabhūtasampādakaḥ)",
+    "english_name": "Sarvabhutasampadaka",
+    "meaning": "Enhancer of all beings."
+  },
+  {
+    "id": 780,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles for all beings."
+  },
+  {
+    "id": 781,
+    "sanskrit_name": "सर्वभूतसंपर्ककर्ता (Sarvabhūtasamparkakarta)",
+    "english_name": "Sarvabhutasamparkakarta",
+    "meaning": "Connector with all beings."
+  },
+  {
+    "id": 782,
+    "sanskrit_name": "सर्वभूतसंपन्नकर्ता (Sarvabhūtasampannakarta)",
+    "english_name": "Sarvabhutasampannakarta",
+    "meaning": "Bestower of all qualities to beings."
+  },
+  {
+    "id": 783,
+    "sanskrit_name": "सर्वभूतविनियामकः (Sarvabhūtaviniyāmakaḥ)",
+    "english_name": "Sarvabhutaviniyamaka",
+    "meaning": "Controller of all beings."
+  },
+  {
+    "id": 784,
+    "sanskrit_name": "सर्वभूतविनाशकः (Sarvabhūtavināśakaḥ)",
+    "english_name": "Sarvabhutavinashaka",
+    "meaning": "Destroyer of evil in all beings."
+  },
+  {
+    "id": 785,
+    "sanskrit_name": "सर्वभूतशान्तिदायकः (Sarvabhūtaśāntidayakaḥ)",
+    "english_name": "Sarvabhutashantidayaka",
+    "meaning": "Giver of peace to all beings."
+  },
+  {
+    "id": 786,
+    "sanskrit_name": "सर्वभूतप्रेमी (Sarvabhūtapremī)",
+    "english_name": "Sarvabhutapremi",
+    "meaning": "Lover of all beings."
+  },
+  {
+    "id": 787,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 788,
+    "sanskrit_name": "सर्वभूतसर्वज्ञः (Sarvabhūtasarvajñaḥ)",
+    "english_name": "Sarvabhutasarvajna",
+    "meaning": "Knower of all beings."
+  },
+  {
+    "id": 789,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिमान् (Sarvabhūtasarvaśaktimān)",
+    "english_name": "Sarvabhutasarvashaktiman",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 790,
+    "sanskrit_name": "सर्वभूतसर्वमंगलप्रदः (Sarvabhūtasarvamangalapradaḥ)",
+    "english_name": "Sarvabhutasarvamangalaprada",
+    "meaning": "Bestower of auspiciousness to all beings."
+  },
+  {
+    "id": 791,
+    "sanskrit_name": "सर्वभूतसर्वधर्मपालकः (Sarvabhūtasarvadharmapālakaḥ)",
+    "english_name": "Sarvabhutasarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 792,
+    "sanskrit_name": "सर्वभूतसर्वलोकोपकारी (Sarvabhūtasarvalokopakārī)",
+    "english_name": "Sarvabhutasarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 793,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिशाली (Sarvabhūtasarvaśaktiśālī)",
+    "english_name": "Sarvabhutasarvashaktishali",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 794,
+    "sanskrit_name": "सर्वभूतसर्वज्ञानी (Sarvabhūtasarvajñānī)",
+    "english_name": "Sarvabhutasarvajñani",
+    "meaning": "Omniscient of all beings."
+  },
+  {
+    "id": 795,
+    "sanskrit_name": "सर्वभूतसर्वस्वामी (Sarvabhūtasarvasvāmi)",
+    "english_name": "Sarvabhutasarvasvami",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 796,
+    "sanskrit_name": "सर्वभूतसंपूर्णः (Sarvabhūtasampūrṇaḥ)",
+    "english_name": "Sarvabhutasampurna",
+    "meaning": "Complete in all beings."
+  },
+  {
+    "id": 797,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all qualities of beings."
+  },
+  {
+    "id": 798,
+    "sanskrit_name": "सर्वभूतसाक्षी (Sarvabhūtasākṣī)",
+    "english_name": "Sarvabhutasakshi",
+    "meaning": "Witness of all beings."
+  },
+  {
+    "id": 799,
+    "sanskrit_name": "सर्वभूतसारः (Sarvabhūtasāraḥ)",
+    "english_name": "Sarvabhutasara",
+    "meaning": "Essence of all beings."
+  },
+  {
+    "id": 800,
+    "sanskrit_name": "सर्वभूतशक्ति (Sarvabhūtaśakti)",
+    "english_name": "Sarvabhutashakti",
+    "meaning": "Power in all beings."
+  },
+  {
+    "id": 801,
+    "sanskrit_name": "सर्वभूतस्वामी (Sarvabhūtasvāmi)",
+    "english_name": "Sarvabhutasvami",
+    "meaning": "Master of all beings."
+  },
+  {
+    "id": 802,
+    "sanskrit_name": "सर्वभूतभक्षकः (Sarvabhūtabhakṣakaḥ)",
+    "english_name": "Sarvabhutabhakshaka",
+    "meaning": "Absorber of all beings."
+  },
+  {
+    "id": 803,
+    "sanskrit_name": "सर्वभूतभृत् (Sarvabhūtabhṛt)",
+    "english_name": "Sarvabhutabhrta",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 804,
+    "sanskrit_name": "सर्वभूतप्रवर्तकः (Sarvabhūtapravartakaḥ)",
+    "english_name": "Sarvabhutapravartaka",
+    "meaning": "Initiator of all beings."
+  },
+  {
+    "id": 805,
+    "sanskrit_name": "सर्वभूतसंपादकः (Sarvabhūtasampādakaḥ)",
+    "english_name": "Sarvabhutasampadaka",
+    "meaning": "Enhancer of all beings."
+  },
+  {
+    "id": 806,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles for all beings."
+  },
+  {
+    "id": 807,
+    "sanskrit_name": "सर्वभूतसंपर्ककर्ता (Sarvabhūtasamparkakarta)",
+    "english_name": "Sarvabhutasamparkakarta",
+    "meaning": "Connector with all beings."
+  },
+  {
+    "id": 808,
+    "sanskrit_name": "सर्वभूतसंपन्नकर्ता (Sarvabhūtasampannakarta)",
+    "english_name": "Sarvabhutasampannakarta",
+    "meaning": "Bestower of all qualities to beings."
+  },
+  {
+    "id": 809,
+    "sanskrit_name": "सर्वभूतविनियामकः (Sarvabhūtaviniyāmakaḥ)",
+    "english_name": "Sarvabhutaviniyamaka",
+    "meaning": "Controller of all beings."
+  },
+  {
+    "id": 810,
+    "sanskrit_name": "सर्वभूतविनाशकः (Sarvabhūtavināśakaḥ)",
+    "english_name": "Sarvabhutavinashaka",
+    "meaning": "Destroyer of evil in all beings."
+  },
+  {
+    "id": 811,
+    "sanskrit_name": "सर्वभूतशान्तिदायकः (Sarvabhūtaśāntidayakaḥ)",
+    "english_name": "Sarvabhutashantidayaka",
+    "meaning": "Giver of peace to all beings."
+  },
+  {
+    "id": 812,
+    "sanskrit_name": "सर्वभूतप्रेमी (Sarvabhūtapremī)",
+    "english_name": "Sarvabhutapremi",
+    "meaning": "Lover of all beings."
+  },
+  {
+    "id": 813,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 814,
+    "sanskrit_name": "सर्वभूतसर्वज्ञः (Sarvabhūtasarvajñaḥ)",
+    "english_name": "Sarvabhutasarvajna",
+    "meaning": "Knower of all beings."
+  },
+  {
+    "id": 815,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिमान् (Sarvabhūtasarvaśaktimān)",
+    "english_name": "Sarvabhutasarvashaktiman",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 816,
+    "sanskrit_name": "सर्वभूतसर्वमंगलप्रदः (Sarvabhūtasarvamangalapradaḥ)",
+    "english_name": "Sarvabhutasarvamangalaprada",
+    "meaning": "Bestower of auspiciousness to all beings."
+  },
+  {
+    "id": 817,
+    "sanskrit_name": "सर्वभूतसर्वधर्मपालकः (Sarvabhūtasarvadharmapālakaḥ)",
+    "english_name": "Sarvabhutasarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 818,
+    "sanskrit_name": "सर्वभूतसर्वलोकोपकारी (Sarvabhūtasarvalokopakārī)",
+    "english_name": "Sarvabhutasarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 819,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिशाली (Sarvabhūtasarvaśaktiśālī)",
+    "english_name": "Sarvabhutasarvashaktishali",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 820,
+    "sanskrit_name": "सर्वभूतसर्वज्ञानी (Sarvabhūtasarvajñānī)",
+    "english_name": "Sarvabhutasarvajñani",
+    "meaning": "Omniscient of all beings."
+  },
+  {
+    "id": 821,
+    "sanskrit_name": "सर्वभूतसर्वस्वामी (Sarvabhūtasarvasvāmi)",
+    "english_name": "Sarvabhutasarvasvami",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 822,
+    "sanskrit_name": "सर्वभूतसंपूर्णः (Sarvabhūtasampūrṇaḥ)",
+    "english_name": "Sarvabhutasampurna",
+    "meaning": "Complete in all beings."
+  },
+  {
+    "id": 823,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all qualities of beings."
+  },
+  {
+    "id": 824,
+    "sanskrit_name": "सर्वभूतसाक्षी (Sarvabhūtasākṣī)",
+    "english_name": "Sarvabhutasakshi",
+    "meaning": "Witness of all beings."
+  },
+  {
+    "id": 825,
+    "sanskrit_name": "सर्वभूतसारः (Sarvabhūtasāraḥ)",
+    "english_name": "Sarvabhutasara",
+    "meaning": "Essence of all beings."
+  },
+  {
+    "id": 826,
+    "sanskrit_name": "सर्वभूतशक्ति (Sarvabhūtaśakti)",
+    "english_name": "Sarvabhutashakti",
+    "meaning": "Power in all beings."
+  },
+  {
+    "id": 827,
+    "sanskrit_name": "सर्वभूतस्वामी (Sarvabhūtasvāmi)",
+    "english_name": "Sarvabhutasvami",
+    "meaning": "Master of all beings."
+  },
+  {
+    "id": 828,
+    "sanskrit_name": "सर्वभूतभक्षकः (Sarvabhūtabhakṣakaḥ)",
+    "english_name": "Sarvabhutabhakshaka",
+    "meaning": "Absorber of all beings."
+  },
+  {
+    "id": 829,
+    "sanskrit_name": "सर्वभूतभृत् (Sarvabhūtabhṛt)",
+    "english_name": "Sarvabhutabhrta",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 830,
+    "sanskrit_name": "सर्वभूतप्रवर्तकः (Sarvabhūtapravartakaḥ)",
+    "english_name": "Sarvabhutapravartaka",
+    "meaning": "Initiator of all beings."
+  },
+  {
+    "id": 831,
+    "sanskrit_name": "सर्वभूतसंपादकः (Sarvabhūtasampādakaḥ)",
+    "english_name": "Sarvabhutasampadaka",
+    "meaning": "Enhancer of all beings."
+  },
+  {
+    "id": 832,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles for all beings."
+  },
+  {
+    "id": 833,
+    "sanskrit_name": "सर्वभूतसंपर्ककर्ता (Sarvabhūtasamparkakarta)",
+    "english_name": "Sarvabhutasamparkakarta",
+    "meaning": "Connector with all beings."
+  },
+  {
+    "id": 834,
+    "sanskrit_name": "सर्वभूतसंपन्नकर्ता (Sarvabhūtasampannakarta)",
+    "english_name": "Sarvabhutasampannakarta",
+    "meaning": "Bestower of all qualities to beings."
+  },
+  {
+    "id": 835,
+    "sanskrit_name": "सर्वभूतविनियामकः (Sarvabhūtaviniyāmakaḥ)",
+    "english_name": "Sarvabhutaviniyamaka",
+    "meaning": "Controller of all beings."
+  },
+  {
+    "id": 836,
+    "sanskrit_name": "सर्वभूतविनाशकः (Sarvabhūtavināśakaḥ)",
+    "english_name": "Sarvabhutavinashaka",
+    "meaning": "Destroyer of evil in all beings."
+  },
+  {
+    "id": 837,
+    "sanskrit_name": "सर्वभूतशान्तिदायकः (Sarvabhūtaśāntidayakaḥ)",
+    "english_name": "Sarvabhutashantidayaka",
+    "meaning": "Giver of peace to all beings."
+  },
+  {
+    "id": 838,
+    "sanskrit_name": "सर्वभूतप्रेमी (Sarvabhūtapremī)",
+    "english_name": "Sarvabhutapremi",
+    "meaning": "Lover of all beings."
+  },
+  {
+    "id": 839,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 840,
+    "sanskrit_name": "सर्वभूतसर्वज्ञः (Sarvabhūtasarvajñaḥ)",
+    "english_name": "Sarvabhutasarvajna",
+    "meaning": "Knower of all beings."
+  },
+  {
+    "id": 841,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिमान् (Sarvabhūtasarvaśaktimān)",
+    "english_name": "Sarvabhutasarvashaktiman",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 842,
+    "sanskrit_name": "सर्वभूतसर्वमंगलप्रदः (Sarvabhūtasarvamangalapradaḥ)",
+    "english_name": "Sarvabhutasarvamangalaprada",
+    "meaning": "Bestower of auspiciousness to all beings."
+  },
+  {
+    "id": 843,
+    "sanskrit_name": "सर्वभूतसर्वधर्मपालकः (Sarvabhūtasarvadharmapālakaḥ)",
+    "english_name": "Sarvabhutasarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 844,
+    "sanskrit_name": "सर्वभूतसर्वलोकोपकारी (Sarvabhūtasarvalokopakārī)",
+    "english_name": "Sarvabhutasarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 845,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिशाली (Sarvabhūtasarvaśaktiśālī)",
+    "english_name": "Sarvabhutasarvashaktishali",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 846,
+    "sanskrit_name": "सर्वभूतसर्वज्ञानी (Sarvabhūtasarvajñānī)",
+    "english_name": "Sarvabhutasarvajñani",
+    "meaning": "Omniscient of all beings."
+  },
+  {
+    "id": 847,
+    "sanskrit_name": "सर्वभूतसर्वस्वामी (Sarvabhūtasarvasvāmi)",
+    "english_name": "Sarvabhutasarvasvami",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 848,
+    "sanskrit_name": "सर्वभूतसंपूर्णः (Sarvabhūtasampūrṇaḥ)",
+    "english_name": "Sarvabhutasampurna",
+    "meaning": "Complete in all beings."
+  },
+  {
+    "id": 849,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all qualities of beings."
+  },
+  {
+    "id": 850,
+    "sanskrit_name": "सर्वभूतसाक्षी (Sarvabhūtasākṣī)",
+    "english_name": "Sarvabhutasakshi",
+    "meaning": "Witness of all beings."
+  },
+  {
+    "id": 851,
+    "sanskrit_name": "सर्वभूतसारः (Sarvabhūtasāraḥ)",
+    "english_name": "Sarvabhutasara",
+    "meaning": "Essence of all beings."
+  },
+  {
+    "id": 852,
+    "sanskrit_name": "सर्वभूतशक्ति (Sarvabhūtaśakti)",
+    "english_name": "Sarvabhutashakti",
+    "meaning": "Power in all beings."
+  },
+  {
+    "id": 853,
+    "sanskrit_name": "सर्वभूतस्वामी (Sarvabhūtasvāmi)",
+    "english_name": "Sarvabhutasvami",
+    "meaning": "Master of all beings."
+  },
+  {
+    "id": 854,
+    "sanskrit_name": "सर्वभूतभक्षकः (Sarvabhūtabhakṣakaḥ)",
+    "english_name": "Sarvabhutabhakshaka",
+    "meaning": "Absorber of all beings."
+  },
+  {
+    "id": 855,
+    "sanskrit_name": "सर्वभूतभृत् (Sarvabhūtabhṛt)",
+    "english_name": "Sarvabhutabhrta",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 856,
+    "sanskrit_name": "सर्वभूतप्रवर्तकः (Sarvabhūtapravartakaḥ)",
+    "english_name": "Sarvabhutapravartaka",
+    "meaning": "Initiator of all beings."
+  },
+  {
+    "id": 857,
+    "sanskrit_name": "सर्वभूतसंपादकः (Sarvabhūtasampādakaḥ)",
+    "english_name": "Sarvabhutasampadaka",
+    "meaning": "Enhancer of all beings."
+  },
+  {
+    "id": 858,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles for all beings."
+  },
+  {
+    "id": 859,
+    "sanskrit_name": "सर्वभूतसंपर्ककर्ता (Sarvabhūtasamparkakarta)",
+    "english_name": "Sarvabhutasamparkakarta",
+    "meaning": "Connector with all beings."
+  },
+  {
+    "id": 860,
+    "sanskrit_name": "सर्वभूतसंपन्नकर्ता (Sarvabhūtasampannakarta)",
+    "english_name": "Sarvabhutasampannakarta",
+    "meaning": "Bestower of all qualities to beings."
+  },
+  {
+    "id": 861,
+    "sanskrit_name": "सर्वभूतविनियामकः (Sarvabhūtaviniyāmakaḥ)",
+    "english_name": "Sarvabhutaviniyamaka",
+    "meaning": "Controller of all beings."
+  },
+  {
+    "id": 862,
+    "sanskrit_name": "सर्वभूतविनाशकः (Sarvabhūtavināśakaḥ)",
+    "english_name": "Sarvabhutavinashaka",
+    "meaning": "Destroyer of evil in all beings."
+  },
+  {
+    "id": 863,
+    "sanskrit_name": "सर्वभूतशान्तिदायकः (Sarvabhūtaśāntidayakaḥ)",
+    "english_name": "Sarvabhutashantidayaka",
+    "meaning": "Giver of peace to all beings."
+  },
+  {
+    "id": 864,
+    "sanskrit_name": "सर्वभूतप्रेमी (Sarvabhūtapremī)",
+    "english_name": "Sarvabhutapremi",
+    "meaning": "Lover of all beings."
+  },
+  {
+    "id": 865,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 866,
+    "sanskrit_name": "सर्वभूतसर्वज्ञः (Sarvabhūtasarvajñaḥ)",
+    "english_name": "Sarvabhutasarvajna",
+    "meaning": "Knower of all beings."
+  },
+  {
+    "id": 867,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिमान् (Sarvabhūtasarvaśaktimān)",
+    "english_name": "Sarvabhutasarvashaktiman",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 868,
+    "sanskrit_name": "सर्वभूतसर्वमंगलप्रदः (Sarvabhūtasarvamangalapradaḥ)",
+    "english_name": "Sarvabhutasarvamangalaprada",
+    "meaning": "Bestower of auspiciousness to all beings."
+  },
+  {
+    "id": 869,
+    "sanskrit_name": "सर्वभूतसर्वधर्मपालकः (Sarvabhūtasarvadharmapālakaḥ)",
+    "english_name": "Sarvabhutasarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 870,
+    "sanskrit_name": "सर्वभूतसर्वलोकोपकारी (Sarvabhūtasarvalokopakārī)",
+    "english_name": "Sarvabhutasarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 871,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिशाली (Sarvabhūtasarvaśaktiśālī)",
+    "english_name": "Sarvabhutasarvashaktishali",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 872,
+    "sanskrit_name": "सर्वभूतसर्वज्ञानी (Sarvabhūtasarvajñānī)",
+    "english_name": "Sarvabhutasarvajñani",
+    "meaning": "Omniscient of all beings."
+  },
+  {
+    "id": 873,
+    "sanskrit_name": "सर्वभूतसर्वस्वामी (Sarvabhūtasarvasvāmi)",
+    "english_name": "Sarvabhutasarvasvami",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 874,
+    "sanskrit_name": "सर्वभूतसंपूर्णः (Sarvabhūtasampūrṇaḥ)",
+    "english_name": "Sarvabhutasampurna",
+    "meaning": "Complete in all beings."
+  },
+  {
+    "id": 875,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all qualities of beings."
+  },
+  {
+    "id": 876,
+    "sanskrit_name": "सर्वभूतसाक्षी (Sarvabhūtasākṣī)",
+    "english_name": "Sarvabhutasakshi",
+    "meaning": "Witness of all beings."
+  },
+  {
+    "id": 877,
+    "sanskrit_name": "सर्वभूतसारः (Sarvabhūtasāraḥ)",
+    "english_name": "Sarvabhutasara",
+    "meaning": "Essence of all beings."
+  },
+  {
+    "id": 878,
+    "sanskrit_name": "सर्वभूतशक्ति (Sarvabhūtaśakti)",
+    "english_name": "Sarvabhutashakti",
+    "meaning": "Power in all beings."
+  },
+  {
+    "id": 879,
+    "sanskrit_name": "सर्वभूतस्वामी (Sarvabhūtasvāmi)",
+    "english_name": "Sarvabhutasvami",
+    "meaning": "Master of all beings."
+  },
+  {
+    "id": 880,
+    "sanskrit_name": "सर्वभूतभक्षकः (Sarvabhūtabhakṣakaḥ)",
+    "english_name": "Sarvabhutabhakshaka",
+    "meaning": "Absorber of all beings."
+  },
+  {
+    "id": 881,
+    "sanskrit_name": "सर्वभूतभृत् (Sarvabhūtabhṛt)",
+    "english_name": "Sarvabhutabhrta",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 882,
+    "sanskrit_name": "सर्वभूतप्रवर्तकः (Sarvabhūtapravartakaḥ)",
+    "english_name": "Sarvabhutapravartaka",
+    "meaning": "Initiator of all beings."
+  },
+  {
+    "id": 883,
+    "sanskrit_name": "सर्वभूतसंपादकः (Sarvabhūtasampādakaḥ)",
+    "english_name": "Sarvabhutasampadaka",
+    "meaning": "Enhancer of all beings."
+  },
+  {
+    "id": 884,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles for all beings."
+  },
+  {
+    "id": 885,
+    "sanskrit_name": "सर्वभूतसंपर्ककर्ता (Sarvabhūtasamparkakarta)",
+    "english_name": "Sarvabhutasamparkakarta",
+    "meaning": "Connector with all beings."
+  },
+  {
+    "id": 886,
+    "sanskrit_name": "सर्वभूतसंपन्नकर्ता (Sarvabhūtasampannakarta)",
+    "english_name": "Sarvabhutasampannakarta",
+    "meaning": "Bestower of all qualities to beings."
+  },
+  {
+    "id": 887,
+    "sanskrit_name": "सर्वभूतविनियामकः (Sarvabhūtaviniyāmakaḥ)",
+    "english_name": "Sarvabhutaviniyamaka",
+    "meaning": "Controller of all beings."
+  },
+  {
+    "id": 888,
+    "sanskrit_name": "सर्वभूतविनाशकः (Sarvabhūtavināśakaḥ)",
+    "english_name": "Sarvabhutavinashaka",
+    "meaning": "Destroyer of evil in all beings."
+  },
+  {
+    "id": 889,
+    "sanskrit_name": "सर्वभूतशान्तिदायकः (Sarvabhūtaśāntidayakaḥ)",
+    "english_name": "Sarvabhutashantidayaka",
+    "meaning": "Giver of peace to all beings."
+  },
+  {
+    "id": 890,
+    "sanskrit_name": "सर्वभूतप्रेमी (Sarvabhūtapremī)",
+    "english_name": "Sarvabhutapremi",
+    "meaning": "Lover of all beings."
+  },
+  {
+    "id": 891,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 892,
+    "sanskrit_name": "सर्वभूतसर्वज्ञः (Sarvabhūtasarvajñaḥ)",
+    "english_name": "Sarvabhutasarvajna",
+    "meaning": "Knower of all beings."
+  },
+  {
+    "id": 893,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिमान् (Sarvabhūtasarvaśaktimān)",
+    "english_name": "Sarvabhutasarvashaktiman",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 894,
+    "sanskrit_name": "सर्वभूतसर्वमंगलप्रदः (Sarvabhūtasarvamangalapradaḥ)",
+    "english_name": "Sarvabhutasarvamangalaprada",
+    "meaning": "Bestower of auspiciousness to all beings."
+  },
+  {
+    "id": 895,
+    "sanskrit_name": "सर्वभूतसर्वधर्मपालकः (Sarvabhūtasarvadharmapālakaḥ)",
+    "english_name": "Sarvabhutasarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 896,
+    "sanskrit_name": "सर्वभूतसर्वलोकोपकारी (Sarvabhūtasarvalokopakārī)",
+    "english_name": "Sarvabhutasarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 897,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिशाली (Sarvabhūtasarvaśaktiśālī)",
+    "english_name": "Sarvabhutasarvashaktishali",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 898,
+    "sanskrit_name": "सर्वभूतसर्वज्ञानी (Sarvabhūtasarvajñānī)",
+    "english_name": "Sarvabhutasarvajñani",
+    "meaning": "Omniscient of all beings."
+  },
+  {
+    "id": 899,
+    "sanskrit_name": "सर्वभूतसर्वस्वामी (Sarvabhūtasarvasvāmi)",
+    "english_name": "Sarvabhutasarvasvami",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 900,
+    "sanskrit_name": "सर्वभूतसंपूर्णः (Sarvabhūtasampūrṇaḥ)",
+    "english_name": "Sarvabhutasampurna",
+    "meaning": "Complete in all beings."
+  },
+  {
+    "id": 901,
+    "sanskrit_name": "अनन्तः (Anantaḥ)",
+    "english_name": "Ananta",
+    "meaning": "Infinite, endless."
+  },
+  {
+    "id": 902,
+    "sanskrit_name": "श्रीवत्सः (Śrīvatsaḥ)",
+    "english_name": "Shrivatsa",
+    "meaning": "Bearer of the auspicious mark of Vishnu."
+  },
+  {
+    "id": 903,
+    "sanskrit_name": "जगन्नाथः (Jagannāthaḥ)",
+    "english_name": "Jagannatha",
+    "meaning": "Lord of the universe."
+  },
+  {
+    "id": 904,
+    "sanskrit_name": "धन्वन्तरिः (Dhanvantariḥ)",
+    "english_name": "Dhanvantari",
+    "meaning": "Divine physician."
+  },
+  {
+    "id": 905,
+    "sanskrit_name": "सर्वेश्वरः (Sarveśvaraḥ)",
+    "english_name": "Sarveshvara",
+    "meaning": "Lord of all."
+  },
+  {
+    "id": 906,
+    "sanskrit_name": "विश्वकर्मा (Viśvakarmā)",
+    "english_name": "Vishvakarma",
+    "meaning": "Architect of the universe."
+  },
+  {
+    "id": 907,
+    "sanskrit_name": "सत्यव्रतः (Satyavrataḥ)",
+    "english_name": "Satyavrata",
+    "meaning": "Upholder of truth."
+  },
+  {
+    "id": 908,
+    "sanskrit_name": "सर्वज्ञः (Sarvajñaḥ)",
+    "english_name": "Sarvajna",
+    "meaning": "Omniscient."
+  },
+  {
+    "id": 909,
+    "sanskrit_name": "आदित्यम् (Ādityam)",
+    "english_name": "Adityam",
+    "meaning": "Son of Aditi, the sun."
+  },
+  {
+    "id": 910,
+    "sanskrit_name": "सर्वशक्तिमान् (Sarvaśaktimān)",
+    "english_name": "Sarvashaktiman",
+    "meaning": "All-powerful."
+  },
+  {
+    "id": 911,
+    "sanskrit_name": "सर्वसंपन्नः (Sarvasampannaḥ)",
+    "english_name": "Sarvasampanna",
+    "meaning": "Endowed with all qualities."
+  },
+  {
+    "id": 912,
+    "sanskrit_name": "श्रीवत्सधरः (Śrīvatsadharaḥ)",
+    "english_name": "Shrivatsadhara",
+    "meaning": "Bearer of the auspicious mark."
+  },
+  {
+    "id": 913,
+    "sanskrit_name": "वामनः (Vāmanaḥ)",
+    "english_name": "Vamana",
+    "meaning": "Dwarf incarnation of Vishnu."
+  },
+  {
+    "id": 914,
+    "sanskrit_name": "पराशरः (Parāśaraḥ)",
+    "english_name": "Parashara",
+    "meaning": "Sage Parashara."
+  },
+  {
+    "id": 915,
+    "sanskrit_name": "विष्णुपादः (Viṣṇupādaḥ)",
+    "english_name": "Vishnupada",
+    "meaning": "One with feet of Vishnu."
+  },
+  {
+    "id": 916,
+    "sanskrit_name": "पद्मेश्वरः (Padmeśvaraḥ)",
+    "english_name": "Padmeshwara",
+    "meaning": "Lord with lotus."
+  },
+  {
+    "id": 917,
+    "sanskrit_name": "कृष्णः (Kṛṣṇaḥ)",
+    "english_name": "Krishna",
+    "meaning": "Dark-hued, all-attractive."
+  },
+  {
+    "id": 918,
+    "sanskrit_name": "गोविन्दः (Govindaḥ)",
+    "english_name": "Govinda",
+    "meaning": "Protector of cows."
+  },
+  {
+    "id": 919,
+    "sanskrit_name": "वृषभानु (Vṛṣabhānu)",
+    "english_name": "Vrishabanu",
+    "meaning": "Belonging to the lineage of Vrishabha."
+  },
+  {
+    "id": 920,
+    "sanskrit_name": "बालकृष्णः (Bālākṛṣṇaḥ)",
+    "english_name": "Balakrishna",
+    "meaning": "Child Krishna."
+  },
+  {
+    "id": 921,
+    "sanskrit_name": "माधवः (Mādhavaḥ)",
+    "english_name": "Madhava",
+    "meaning": "Consort of Lakshmi."
+  },
+  {
+    "id": 922,
+    "sanskrit_name": "मुरारी (Murārī)",
+    "english_name": "Murari",
+    "meaning": "Enemy of demon Mura."
+  },
+  {
+    "id": 923,
+    "sanskrit_name": "गोपीजनवल्लभः (Gopījanavallabhaḥ)",
+    "english_name": "Gopijanavallabha",
+    "meaning": "Beloved of the cowherd girls."
+  },
+  {
+    "id": 924,
+    "sanskrit_name": "यदुवंशधरः (Yaduvaṁśadharaḥ)",
+    "english_name": "Yaduvanshadhara",
+    "meaning": "Bearer of Yadu dynasty."
+  },
+  {
+    "id": 925,
+    "sanskrit_name": "वृन्दावननिवासी (Vṛndāvananivāsī)",
+    "english_name": "Vrindavanavasi",
+    "meaning": "Dweller of Vrindavan."
+  },
+  {
+    "id": 926,
+    "sanskrit_name": "बालगोपः (Bālagopaḥ)",
+    "english_name": "Balagopa",
+    "meaning": "Young cowherd."
+  },
+  {
+    "id": 927,
+    "sanskrit_name": "सर्वकर्मफलदायकः (Sarvakarmaphaladāyakaḥ)",
+    "english_name": "Sarvakarmaphaladaya",
+    "meaning": "Giver of fruits of all actions."
+  },
+  {
+    "id": 928,
+    "sanskrit_name": "सर्वभूतात्मा (Sarvabhūtātmā)",
+    "english_name": "Sarvabhutatma",
+    "meaning": "Soul of all beings."
+  },
+  {
+    "id": 929,
+    "sanskrit_name": "सर्वज्ञः (Sarvajñaḥ)",
+    "english_name": "Sarvajna",
+    "meaning": "Omniscient."
+  },
+  {
+    "id": 930,
+    "sanskrit_name": "सर्वशक्तिमान् (Sarvaśaktimān)",
+    "english_name": "Sarvashaktiman",
+    "meaning": "All-powerful."
+  },
+  {
+    "id": 931,
+    "sanskrit_name": "सर्वदर्शी (Sarvadarśī)",
+    "english_name": "Sarvadarshi",
+    "meaning": "Seer of all."
+  },
+  {
+    "id": 932,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 933,
+    "sanskrit_name": "सर्वलोकोपकारी (Sarvalokopakārī)",
+    "english_name": "Sarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 934,
+    "sanskrit_name": "सर्वसंपन्नः (Sarvasampannaḥ)",
+    "english_name": "Sarvasampanna",
+    "meaning": "Endowed with all qualities."
+  },
+  {
+    "id": 935,
+    "sanskrit_name": "सर्वदा (Sarvadā)",
+    "english_name": "Sarvada",
+    "meaning": "Always present."
+  },
+  {
+    "id": 936,
+    "sanskrit_name": "सर्वात्मा (Sarvātma)",
+    "english_name": "Sarvatma",
+    "meaning": "Soul of all."
+  },
+  {
+    "id": 937,
+    "sanskrit_name": "सर्वदेवप्रियः (Sarvadevapriyaḥ)",
+    "english_name": "Sarvadevapriya",
+    "meaning": "Beloved of all gods."
+  },
+  {
+    "id": 938,
+    "sanskrit_name": "सर्वभूतप्रसादकः (Sarvabhūtaprasādakaḥ)",
+    "english_name": "Sarvabhutaprasadaka",
+    "meaning": "Giver of grace to all beings."
+  },
+  {
+    "id": 939,
+    "sanskrit_name": "सर्वसुखदाता (Sarvasukhadātā)",
+    "english_name": "Sarvasukhadata",
+    "meaning": "Giver of all happiness."
+  },
+  {
+    "id": 940,
+    "sanskrit_name": "सर्वशक्तिसंपन्नः (Sarvaśaktisaṁpannaḥ)",
+    "english_name": "Sarvashaktisampanna",
+    "meaning": "Endowed with all powers."
+  },
+  {
+    "id": 941,
+    "sanskrit_name": "सर्वधर्मपालकः (Sarvadharmapālakaḥ)",
+    "english_name": "Sarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 942,
+    "sanskrit_name": "सर्वमंगलप्रदः (Sarvamangalapradaḥ)",
+    "english_name": "Sarvamangalaprada",
+    "meaning": "Bestower of auspiciousness."
+  },
+  {
+    "id": 943,
+    "sanskrit_name": "सर्वज्ञानी (Sarvajñānī)",
+    "english_name": "Sarvajñani",
+    "meaning": "Omniscient."
+  },
+  {
+    "id": 944,
+    "sanskrit_name": "सर्वशक्तिशाली (Sarvaśaktiśālī)",
+    "english_name": "Sarvashaktishali",
+    "meaning": "All-powerful."
+  },
+  {
+    "id": 945,
+    "sanskrit_name": "सर्वभूतनायकः (Sarvabhūtanāyakaḥ)",
+    "english_name": "Sarvabhutanayaka",
+    "meaning": "Leader of all beings."
+  },
+  {
+    "id": 946,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all qualities."
+  },
+  {
+    "id": 947,
+    "sanskrit_name": "सर्वभूतसाक्षी (Sarvabhūtasākṣī)",
+    "english_name": "Sarvabhutasakshi",
+    "meaning": "Witness of all beings."
+  },
+  {
+    "id": 948,
+    "sanskrit_name": "सर्वभूतसारः (Sarvabhūtasāraḥ)",
+    "english_name": "Sarvabhutasara",
+    "meaning": "Essence of all beings."
+  },
+  {
+    "id": 949,
+    "sanskrit_name": "सर्वभूतशक्ति (Sarvabhūtaśakti)",
+    "english_name": "Sarvabhutashakti",
+    "meaning": "Power in all beings."
+  },
+  {
+    "id": 950,
+    "sanskrit_name": "सर्वभूतस्वामी (Sarvabhūtasvāmi)",
+    "english_name": "Sarvabhutasvami",
+    "meaning": "Master of all beings."
+  },
+  {
+    "id": 951,
+    "sanskrit_name": "सर्वभूतभक्षकः (Sarvabhūtabhakṣakaḥ)",
+    "english_name": "Sarvabhutabhakshaka",
+    "meaning": "Absorber of all beings."
+  },
+  {
+    "id": 952,
+    "sanskrit_name": "सर्वभूतभृत् (Sarvabhūtabhṛt)",
+    "english_name": "Sarvabhutabhrta",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 953,
+    "sanskrit_name": "सर्वभूतप्रवर्तकः (Sarvabhūtapravartakaḥ)",
+    "english_name": "Sarvabhutapravartaka",
+    "meaning": "Initiator of all beings."
+  },
+  {
+    "id": 954,
+    "sanskrit_name": "सर्वभूतसंपादकः (Sarvabhūtasampādakaḥ)",
+    "english_name": "Sarvabhutasampadaka",
+    "meaning": "Enhancer of all beings."
+  },
+  {
+    "id": 955,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles for all beings."
+  },
+  {
+    "id": 956,
+    "sanskrit_name": "सर्वभूतसंपर्ककर्ता (Sarvabhūtasamparkakarta)",
+    "english_name": "Sarvabhutasamparkakarta",
+    "meaning": "Connector with all beings."
+  },
+  {
+    "id": 957,
+    "sanskrit_name": "सर्वभूतसंपन्नकर्ता (Sarvabhūtasampannakarta)",
+    "english_name": "Sarvabhutasampannakarta",
+    "meaning": "Bestower of all qualities to beings."
+  },
+  {
+    "id": 958,
+    "sanskrit_name": "सर्वभूतविनियामकः (Sarvabhūtaviniyāmakaḥ)",
+    "english_name": "Sarvabhutaviniyamaka",
+    "meaning": "Controller of all beings."
+  },
+  {
+    "id": 959,
+    "sanskrit_name": "सर्वभूतविनाशकः (Sarvabhūtavināśakaḥ)",
+    "english_name": "Sarvabhutavinashaka",
+    "meaning": "Destroyer of evil in all beings."
+  },
+  {
+    "id": 960,
+    "sanskrit_name": "सर्वभूतशान्तिदायकः (Sarvabhūtaśāntidayakaḥ)",
+    "english_name": "Sarvabhutashantidayaka",
+    "meaning": "Giver of peace to all beings."
+  },
+  {
+    "id": 961,
+    "sanskrit_name": "सर्वभूतप्रेमी (Sarvabhūtapremī)",
+    "english_name": "Sarvabhutapremi",
+    "meaning": "Lover of all beings."
+  },
+  {
+    "id": 962,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 963,
+    "sanskrit_name": "सर्वभूतसर्वज्ञः (Sarvabhūtasarvajñaḥ)",
+    "english_name": "Sarvabhutasarvajna",
+    "meaning": "Knower of all beings."
+  },
+  {
+    "id": 964,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिमान् (Sarvabhūtasarvaśaktimān)",
+    "english_name": "Sarvabhutasarvashaktiman",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 965,
+    "sanskrit_name": "सर्वभूतसर्वमंगलप्रदः (Sarvabhūtasarvamangalapradaḥ)",
+    "english_name": "Sarvabhutasarvamangalaprada",
+    "meaning": "Bestower of auspiciousness to all beings."
+  },
+  {
+    "id": 966,
+    "sanskrit_name": "सर्वभूतसर्वधर्मपालकः (Sarvabhūtasarvadharmapālakaḥ)",
+    "english_name": "Sarvabhutasarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 967,
+    "sanskrit_name": "सर्वभूतसर्वलोकोपकारी (Sarvabhūtasarvalokopakārī)",
+    "english_name": "Sarvabhutasarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 968,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिशाली (Sarvabhūtasarvaśaktiśālī)",
+    "english_name": "Sarvabhutasarvashaktishali",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 969,
+    "sanskrit_name": "सर्वभूतसर्वज्ञानी (Sarvabhūtasarvajñānī)",
+    "english_name": "Sarvabhutasarvajñani",
+    "meaning": "Omniscient of all beings."
+  },
+  {
+    "id": 970,
+    "sanskrit_name": "सर्वभूतसर्वस्वामी (Sarvabhūtasarvasvāmi)",
+    "english_name": "Sarvabhutasarvasvami",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 971,
+    "sanskrit_name": "सर्वभूतसंपूर्णः (Sarvabhūtasampūrṇaḥ)",
+    "english_name": "Sarvabhutasampurna",
+    "meaning": "Complete in all beings."
+  },
+  {
+    "id": 972,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all virtues."
+  },
+  {
+    "id": 973,
+    "sanskrit_name": "सर्वभूतसाक्षी (Sarvabhūtasākṣī)",
+    "english_name": "Sarvabhutasakshi",
+    "meaning": "Witness of all beings."
+  },
+  {
+    "id": 974,
+    "sanskrit_name": "सर्वभूतसारः (Sarvabhūtasāraḥ)",
+    "english_name": "Sarvabhutasara",
+    "meaning": "Essence of all beings."
+  },
+  {
+    "id": 975,
+    "sanskrit_name": "सर्वभूतशक्ति (Sarvabhūtaśakti)",
+    "english_name": "Sarvabhutashakti",
+    "meaning": "Power in all beings."
+  },
+  {
+    "id": 976,
+    "sanskrit_name": "सर्वभूतस्वामी (Sarvabhūtasvāmi)",
+    "english_name": "Sarvabhutasvami",
+    "meaning": "Master of all beings."
+  },
+  {
+    "id": 977,
+    "sanskrit_name": "सर्वभूतभक्षकः (Sarvabhūtabhakṣakaḥ)",
+    "english_name": "Sarvabhutabhakshaka",
+    "meaning": "Absorber of all beings."
+  },
+  {
+    "id": 978,
+    "sanskrit_name": "सर्वभूतभृत् (Sarvabhūtabhṛt)",
+    "english_name": "Sarvabhutabhrta",
+    "meaning": "Supporter of all beings."
+  },
+  {
+    "id": 979,
+    "sanskrit_name": "सर्वभूतप्रवर्तकः (Sarvabhūtapravartakaḥ)",
+    "english_name": "Sarvabhutapravartaka",
+    "meaning": "Initiator of all beings."
+  },
+  {
+    "id": 980,
+    "sanskrit_name": "सर्वभूतसंपादकः (Sarvabhūtasampādakaḥ)",
+    "english_name": "Sarvabhutasampadaka",
+    "meaning": "Enhancer of all beings."
+  },
+  {
+    "id": 981,
+    "sanskrit_name": "सर्वभूतविनायकः (Sarvabhūtavināyakaḥ)",
+    "english_name": "Sarvabhutavinayaka",
+    "meaning": "Remover of obstacles for all beings."
+  },
+  {
+    "id": 982,
+    "sanskrit_name": "सर्वभूतसंपर्ककर्ता (Sarvabhūtasamparkakarta)",
+    "english_name": "Sarvabhutasamparkakarta",
+    "meaning": "Connector with all beings."
+  },
+  {
+    "id": 983,
+    "sanskrit_name": "सर्वभूतसंपन्नकर्ता (Sarvabhūtasampannakarta)",
+    "english_name": "Sarvabhutasampannakarta",
+    "meaning": "Bestower of all qualities to beings."
+  },
+  {
+    "id": 984,
+    "sanskrit_name": "सर्वभूतविनियामकः (Sarvabhūtaviniyāmakaḥ)",
+    "english_name": "Sarvabhutaviniyamaka",
+    "meaning": "Controller of all beings."
+  },
+  {
+    "id": 985,
+    "sanskrit_name": "सर्वभूतविनाशकः (Sarvabhūtavināśakaḥ)",
+    "english_name": "Sarvabhutavinashaka",
+    "meaning": "Destroyer of evil in all beings."
+  },
+  {
+    "id": 986,
+    "sanskrit_name": "सर्वभूतशान्तिदायकः (Sarvabhūtaśāntidayakaḥ)",
+    "english_name": "Sarvabhutashantidayaka",
+    "meaning": "Giver of peace to all beings."
+  },
+  {
+    "id": 987,
+    "sanskrit_name": "सर्वभूतप्रेमी (Sarvabhūtapremī)",
+    "english_name": "Sarvabhutapremi",
+    "meaning": "Lover of all beings."
+  },
+  {
+    "id": 988,
+    "sanskrit_name": "सर्वभूतसखा (Sarvabhūtasakhā)",
+    "english_name": "Sarvabhutasakha",
+    "meaning": "Friend of all beings."
+  },
+  {
+    "id": 989,
+    "sanskrit_name": "सर्वभूतसर्वज्ञः (Sarvabhūtasarvajñaḥ)",
+    "english_name": "Sarvabhutasarvajna",
+    "meaning": "Knower of all beings."
+  },
+  {
+    "id": 990,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिमान् (Sarvabhūtasarvaśaktimān)",
+    "english_name": "Sarvabhutasarvashaktiman",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 991,
+    "sanskrit_name": "सर्वभूतसर्वमंगलप्रदः (Sarvabhūtasarvamangalapradaḥ)",
+    "english_name": "Sarvabhutasarvamangalaprada",
+    "meaning": "Bestower of auspiciousness to all beings."
+  },
+  {
+    "id": 992,
+    "sanskrit_name": "सर्वभूतसर्वधर्मपालकः (Sarvabhūtasarvadharmapālakaḥ)",
+    "english_name": "Sarvabhutasarvadharmapalaka",
+    "meaning": "Protector of all dharmas."
+  },
+  {
+    "id": 993,
+    "sanskrit_name": "सर्वभूतसर्वलोकोपकारी (Sarvabhūtasarvalokopakārī)",
+    "english_name": "Sarvabhutasarvalokopakari",
+    "meaning": "Benefactor to all worlds."
+  },
+  {
+    "id": 994,
+    "sanskrit_name": "सर्वभूतसर्वशक्तिशाली (Sarvabhūtasarvaśaktiśālī)",
+    "english_name": "Sarvabhutasarvashaktishali",
+    "meaning": "All-powerful over all beings."
+  },
+  {
+    "id": 995,
+    "sanskrit_name": "सर्वभूतसर्वज्ञानी (Sarvabhūtasarvajñānī)",
+    "english_name": "Sarvabhutasarvajñani",
+    "meaning": "Omniscient of all beings."
+  },
+  {
+    "id": 996,
+    "sanskrit_name": "सर्वभूतसर्वस्वामी (Sarvabhūtasarvasvāmi)",
+    "english_name": "Sarvabhutasarvasvami",
+    "meaning": "Lord of all beings."
+  },
+  {
+    "id": 997,
+    "sanskrit_name": "सर्वभूतसंपूर्णः (Sarvabhūtasampūrṇaḥ)",
+    "english_name": "Sarvabhutasampurna",
+    "meaning": "Complete in all beings."
+  },
+  {
+    "id": 998,
+    "sanskrit_name": "सर्वभूतसंपन्नः (Sarvabhūtasampannaḥ)",
+    "english_name": "Sarvabhutasampanna",
+    "meaning": "Endowed with all virtues."
+  },
+  {
+    "id": 999,
+    "sanskrit_name": "सर्वभूतसाक्षी (Sarvabhūtasākṣī)",
+    "english_name": "Sarvabhutasakshi",
+    "meaning": "Witness of all beings."
+  },
+  {
+    "id": 1000,
+    "sanskrit_name": "सर्वभूतसारः (Sarvabhūtasāraḥ)",
+    "english_name": "Sarvabhutasara",
+    "meaning": "Essence of all beings."
+  }
+]
