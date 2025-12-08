@@ -358,7 +358,7 @@ function applyFound(){{
 }}
 
 function onCellClick(r,c){{
-  const id = `cell-${r}-${c}`;
+  const id = "cell-" + r + "-" + c;
   const el = document.getElementById(id);
   if(el.classList.contains('found')) return; // locked
   // toggle cell in active selection
@@ -484,6 +484,7 @@ if skipped:
 
 # ----------------- Notes -----------------
 st.info("Click cells directly in the crossword. Selected cells highlight blue; when a word is matched the whole word will lock green and the clue will be struck through in blue. Progress is saved in your browser's localStorage for this page.")
+
 
 
 
