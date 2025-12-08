@@ -331,7 +331,7 @@ function buildGrid(){{
       el.style.left = (c*cellW) + 'px';
       el.style.top = (r*cellH) + 'px';
       el.style.fontSize = Math.floor(cellW*0.45) + 'px';
-      el.id = `cell-${r}-${c}`;
+      el.id = el.id = "cell-" + r + "-" + c;
       el.addEventListener('click', () => onCellClick(r,c));
       layer.appendChild(el);
     }}
@@ -484,5 +484,6 @@ if skipped:
 
 # ----------------- Notes -----------------
 st.info("Click cells directly in the crossword. Selected cells highlight blue; when a word is matched the whole word will lock green and the clue will be struck through in blue. Progress is saved in your browser's localStorage for this page.")
+
 
 
